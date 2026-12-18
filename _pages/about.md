@@ -57,7 +57,7 @@ My **first-author research** spans neural architecture search ([FairNAS](https:/
   <dt>World’s Top 2% Scientists</dt>
   <dd><a href="{{ site.data.research.annual_list_url }}">Stanford/Elsevier</a> · 2024–2026</dd>
   <dt>Paper Digest’s Most Influential Papers</dt>
-  <dd><a href="https://resources.paperdigest.org/2022/02/most-influential-iccv-papers-2022-02/">FairNAS</a> · <a href="https://www.paperdigest.org/2025/09/most-influential-nips-papers-2025-09-version/">Twins</a> · <a href="https://resources.paperdigest.org/2024/09/most-influential-iclr-papers-2024-09/">CPVT</a> (first author)</dd>
+  <dd>First author on all three: <a href="https://resources.paperdigest.org/2022/02/most-influential-iccv-papers-2022-02/">FairNAS</a>&nbsp;·&nbsp;<a href="https://www.paperdigest.org/2025/09/most-influential-nips-papers-2025-09-version/">Twins</a>&nbsp;·&nbsp;<a href="https://resources.paperdigest.org/2024/09/most-influential-iclr-papers-2024-09/">CPVT</a></dd>
   <dt>Top 100 AI Scholars</dt>
   <dd>AMiner · 2023 · <a href="{{ site.data.research.aminer_profile_url }}">Scholar profile</a></dd>
 </dl>
