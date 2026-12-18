@@ -16,16 +16,16 @@ redirect_from:
 
 <div class="stats-grid">
   <div class="stat-item">
-    <span class="stat-number">16,000+</span>
+    <span class="stat-number">{{ site.data.research.citations }}</span>
     <span class="stat-label">Total Citations</span>
   </div>
   <div class="stat-item">
-    <span class="stat-number">6,000+</span>
+    <span class="stat-number">{{ site.data.research.first_author_citations }}</span>
     <span class="stat-label">First-Author Citations</span>
   </div>
   <div class="stat-item">
-    <span class="stat-number">100+</span>
-    <span class="stat-label">Top AI Venue Papers</span>
+    <span class="stat-number">{{ site.data.research.venue_papers }}</span>
+    <span class="stat-label">Top AI Conference &amp; Journal Papers</span>
   </div>
   <div class="stat-item">
     <span class="stat-number">100+</span>
@@ -33,7 +33,7 @@ redirect_from:
   </div>
 </div>
 
-<p class="profile-proof">Citations: <a href="https://scholar.google.com/citations?user=jn21pUsAAAAJ&amp;hl=en">Google Scholar</a> · Paper count includes published works and confirmed acceptances as of September 27, 2026; see <a href="/publications/">Publications</a> for the counting scope.</p>
+<p class="profile-proof"><a href="{{ site.data.research.scholar_url | escape_once }}">Google Scholar</a> · {{ site.data.research.as_of }} · <a href="/publications/">Publications and counting method</a></p>
 
 ---
 
@@ -66,7 +66,7 @@ Leads DreamX, an organization with two complementary mandates: building frontier
 Built the foundational vision team from **0 to 30 members**, covering model architecture, multimodal foundation models, detection, and industrial perception.
 
 - Created first-authored research including **Twins** (NeurIPS 2021), **CPVT** (ICLR 2023), **VisionLLaMA** (ECCV 2024), **MobileVLM**, and **QARepVGG** (AAAI 2024)
-- Led the open-source **YOLOv6** industrial detection framework and the department-wide production adoption of Twins and YOLOv6; QARepVGG addressed the quantization bottleneck in RepVGG-style deployment
+- Led the **YOLOv6** project, designed its [EfficientRep backbone](https://arxiv.org/pdf/2209.02976#page=3) and oversaw the deployment of YOLOv6 and Twins across the department. With QARepVGG, the accuracy loss from INT8 quantization on YOLOv6s fell from 7.4 to 1.3 mAP points.
 - Shipped 3D perception systems for autonomous delivery vehicles and drones, reducing annotation and serving costs
 
 </div>
@@ -117,8 +117,8 @@ Selected Contributions
 
 **First-Author Research**
 
-- [GPG](https://arxiv.org/abs/2504.02546) — Simple and strong reinforcement learning for model reasoning · **ICLR 2026** · First author · Adopted by ByteDance's [VERL](https://verl.readthedocs.io/en/latest/algo/gpg.html)
-- [USP](https://arxiv.org/abs/2503.06132) — Unified self-supervised pretraining for image generation and understanding · **ICCV 2025** · First author
+- [GPG](https://arxiv.org/abs/2504.02546) · **ICLR 2026** · First author. GPG averaged 57.7% on five math benchmarks at 45% of DAPO’s training cost, compared with DAPO’s 56.0%. The [verl](https://verl.readthedocs.io/en/latest/algo/gpg.html) framework supports GPG.
+- [USP](https://arxiv.org/abs/2503.06132) · **ICCV 2025** · First author. The same pretrained weights support image recognition and generation. On DiT-XL/2, USP reduced total training compute from 622 to 98 H20 GPU-days at comparable image quality, including pretraining.
 - [VisionLLaMA](https://arxiv.org/abs/2403.00522) — LLaMA-style vision foundation architecture with auto-scaling 2D RoPE · **ECCV 2024** · First author
 - [MobileVLM](https://arxiv.org/abs/2312.16886) — Compact vision-language model designed for real-time mobile deployment · First author
 - [QARepVGG](https://arxiv.org/abs/2212.01593) — Quantization-aware RepVGG for industrial deployment · **AAAI 2024** · First author
@@ -134,13 +134,13 @@ Selected Contributions
 - [DreamX-Phi](https://github.com/AMAP-ML/DreamX-Phi) — Geometry-aware, action-conditioned video world model for robotic manipulation
 - [LongHorizon-Harness](https://github.com/AMAP-ML/LongHorizon-Harness) — Verified long-horizon computer use with durable task state and a Manage-Execute-Audit loop
 - [MobilityBench](https://arxiv.org/abs/2602.22638) — Real-world route-planning agent benchmark · **KDD 2026 Oral**
-- [YOLOv6](https://github.com/meituan/YOLOv6) — Industrial real-time object detection framework with broad open-source and production adoption
+- [YOLOv6](https://github.com/meituan/YOLOv6) — Project lead and designer of the EfficientRep backbone for real-time object detection
 
 </div>
 </div>
 
 <p style="text-align: right; font-size: 0.85em; color: #999;">
-  → <a href="/publications/">Full publication list (120+ papers and preprints)</a>
+  → <a href="/publications/">Publications ({{ site.data.research.papers }} papers and preprints)</a>
 </p>
 
 ---
@@ -150,6 +150,7 @@ Honors &amp; Recognition
 
 <ul class="awards-list">
   <li><strong>State Scientific and Technological Progress Award, First Prize</strong>, 2018 — core contributor to the Complex Power Grid Autonomy project</li>
+  <li><a href="{{ site.data.research.annual_list_url }}"><strong>World’s Top 2% Scientists</strong></a>, Stanford/Elsevier annual citation-impact list, 2024–2026</li>
   <li><strong>Top 100 AI Scholars</strong>, AMiner 2023</li>
   <li><strong>3 first-authored papers</strong> on PaperDigest's Most Influential lists: <a href="https://resources.paperdigest.org/2022/02/most-influential-iccv-papers-2022-02/"><em>FairNAS</em></a>, <a href="https://www.paperdigest.org/2025/09/most-influential-nips-papers-2025-09-version/"><em>Twins</em></a>, and <a href="https://resources.paperdigest.org/2024/09/most-influential-iclr-papers-2024-09/"><em>CPVT</em></a></li>
   <li><strong>2nd Place</strong>, Xiaomi "Million Dollar Prize" — Automated Neural Network Design</li>
@@ -162,6 +163,7 @@ Professional Service
 
 <div class="service-badges">
   <span class="service-badge">Area Chair · ICLR 2026–2027</span>
+  <span class="service-badge">Area Chair · ICML</span>
   <span class="service-badge">Area Chair · NeurIPS 2026</span>
   <span class="service-badge">SPC · AAAI 2026–2027</span>
   <span class="service-badge">SPC · IJCAI 2026</span>

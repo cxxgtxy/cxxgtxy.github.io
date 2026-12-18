@@ -30,8 +30,10 @@ description: "Recent updates from Xiangxiang Chu and DreamX, including papers, o
 Latest DreamX Updates
 ------
 
-These items are curated from recent DreamX releases and paper/project updates, with the newest and most product-relevant signals first.
+DreamX announcements and selected research releases, in reverse chronological order.
 
+- **2026.12.18** — **ICLR 2027** accepted **10 DreamX papers**. [LoopArena](https://arxiv.org/abs/2608.28281) evaluates how well a model can guide a coding agent across multiple rounds of work. [Team announcement](https://github.com/AMAP-ML/.github/blob/703055a0f74fe3f6d6102d33057b88f334774e52/profile/README.md#recent-updates)
+- **2026.12.03** — **AAAI 2027** accepted **3 DreamX papers**, including [ECOS](https://arxiv.org/abs/2612.09310), a method for calibrating training targets in on-policy self-distillation. [Code](https://github.com/AMAP-ML/ECOS) · [Team announcement](https://github.com/AMAP-ML/.github/blob/03431d24aa46dd12a64c0b7d58d4711408a509a5/profile/README.md#recent-updates)
 - **2026.09.26** — DreamX had **14 papers accepted to NeurIPS 2026**: **11 Main Track** and **3 Evaluations & Datasets (E&D) Track** papers, including **one Spotlight**. [Team announcement](https://github.com/AMAP-ML#recent-updates)
 - **2026.09.03** — [DreamX-Creator 1.0](https://github.com/AMAP-ML/DreamX-Creator) released model weights and inference code for native joint audio-video generation with a **7B model** and an **autoregressive one-step 2K refiner**. [Technical report](https://arxiv.org/abs/2608.31106) · [Model weights](https://huggingface.co/GD-ML/DreamX-Creator)
 - **2026.08.21** — DreamX had three papers accepted to **EMNLP 2026**: [SkillForge](https://arxiv.org/abs/2608.24747), [Role-Agent](https://arxiv.org/abs/2606.10917), and [M<sup>2</sup>Note](https://arxiv.org/abs/2607.00685), advancing verifiable skill evolution, dual-role agents, and continual vision-language learning.

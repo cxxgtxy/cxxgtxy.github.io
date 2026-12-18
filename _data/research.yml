@@ -1,0 +1,16 @@
+# Public lower bounds, refreshed together. Scholar: 17,836 total citations.
+# The 20 first-listed papers in the 100 most-cited records had 6,677 citations.
+as_of: "December 18, 2026"
+citations: "17,800+"
+first_author_citations: "6,600+"
+h_index: 43
+i10_index: 98
+gpg_citations: "180+"
+# 149 listed works, 102 at the selected venues. Count the author's own
+# accepted papers, not the full totals in DreamX's announcements.
+# ICLR, ICML, NeurIPS, AAAI, CVPR, ICCV, ECCV, ACL, EMNLP, KDD, WWW,
+# CIKM, RecSys, ACM MM, SIGGRAPH, SIGGRAPH Asia, IJCV, IEEE TMM and TCSVT.
+papers: "140+"
+venue_papers: "100+"
+scholar_url: "https://scholar.google.com/citations?user=jn21pUsAAAAJ&hl=en&pagesize=100"
+annual_list_url: "https://topscinet.com/scientist_profile/Chu,%20Xiangxiang/2017/?stype=single_year"

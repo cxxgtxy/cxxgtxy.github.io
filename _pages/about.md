@@ -3,9 +3,8 @@ permalink: /
 title: "Xiangxiang Chu (初祥祥)"
 seo_title: "Xiangxiang Chu (初祥祥) - DreamX, AMAP Spatial Intelligence"
 og_title: "Xiangxiang Chu (初祥祥) - Head of DreamX"
-excerpt: "Xiangxiang Chu (初祥祥), Senior Director at Alibaba AMAP and head of DreamX, a 100+ member AI team building spatial intelligence models and systems. 16,000+ citations, 120+ research papers and preprints, including 100+ papers published or accepted at leading AI conferences and journals."
-description: "Xiangxiang Chu (初祥祥), Senior Director at Alibaba AMAP and head of DreamX, a 100+ member AI team building spatial intelligence models and systems. 16,000+ citations, 120+ research papers and preprints, including 100+ papers published or accepted at leading AI conferences and journals."
-og_image: "og-card-dreamx.png"
+excerpt: "Xiangxiang Chu (初祥祥) is Senior Director at Alibaba and Head of DreamX. His research spans spatial intelligence, efficient AI, generative models and reinforcement learning."
+description: "Xiangxiang Chu (初祥祥) is Senior Director at Alibaba and Head of DreamX. His research spans spatial intelligence, efficient AI, generative models and reinforcement learning."
 author_profile: true
 redirect_from: 
   - /about/
@@ -15,7 +14,7 @@ redirect_from:
 <p class="profile-subtitle">Senior Director & Head of DreamX, Alibaba</p>
 
 <div class="vision-statement" markdown="1">
-I build foundation AI systems that move from original research to reproducible open source and large-scale map, mobility, and interactive AI products. I lead **DreamX** at Alibaba AMAP, a 100+ member product-facing AI team building **spatial intelligence models and systems** that understand and predict, generate and simulate, plan and act in the real world. Our work is grounded in AMAP products serving **300M+ users every day**. My research record includes **100+ papers published or accepted at leading AI conferences and journals**.
+I lead **DreamX** at Alibaba AMAP, where we build **spatial intelligence** systems for mapping, mobility and local services. Our work supports AMAP products used by **300M+ people daily**. My own research asks how to make AI more efficient, from the design of the **YOLOv6** backbone to training image generators with [USP](https://arxiv.org/abs/2503.06132) and reasoning models with [GPG](https://arxiv.org/abs/2504.02546).
 </div>
 
 <div class="profile-actions">
@@ -29,16 +28,16 @@ I build foundation AI systems that move from original research to reproducible o
 
 <div class="stats-grid">
   <div class="stat-item">
-    <span class="stat-number">16,000+</span>
+    <span class="stat-number">{{ site.data.research.citations }}</span>
     <span class="stat-label">Total Citations</span>
   </div>
   <div class="stat-item">
-    <span class="stat-number">6,000+</span>
-    <span class="stat-label">As First Author</span>
+    <span class="stat-number">{{ site.data.research.first_author_citations }}</span>
+    <span class="stat-label">First-Author Citations</span>
   </div>
   <div class="stat-item">
-    <span class="stat-number">100+</span>
-    <span class="stat-label">Top-Conference &amp; Journal Papers</span>
+    <span class="stat-number">{{ site.data.research.venue_papers }}</span>
+    <span class="stat-label">Top AI Conference &amp; Journal Papers</span>
   </div>
   <div class="stat-item">
     <span class="stat-number">300M+</span>
@@ -46,7 +45,7 @@ I build foundation AI systems that move from original research to reproducible o
   </div>
 </div>
 
-<p class="profile-proof">Citations: <a href="https://scholar.google.com/citations?user=jn21pUsAAAAJ&hl=zh-CN">Google Scholar</a> · Publication count includes confirmed acceptances as of September 27, 2026; see <a href="/publications/">Publications</a> for the counting scope.</p>
+<p class="profile-proof"><a href="{{ site.data.research.scholar_url | escape_once }}">Google Scholar</a> · {{ site.data.research.as_of }} · <a href="/publications/">Publications and counting method</a></p>
 
 ---
 
@@ -54,6 +53,14 @@ Recent Updates
 ------
 
 <div class="updates-list">
+  <div class="update-item">
+    <span class="update-item__date">2026.12.18</span>
+    <span class="update-item__text">DreamX had <strong>10 papers accepted at ICLR 2027</strong>, including <a href="https://arxiv.org/abs/2608.28281">LoopArena</a>. <a href="https://github.com/AMAP-ML/.github/blob/703055a0f74fe3f6d6102d33057b88f334774e52/profile/README.md#recent-updates">Team announcement</a>.</span>
+  </div>
+  <div class="update-item">
+    <span class="update-item__date">2026.12.03</span>
+    <span class="update-item__text">DreamX had <strong>3 papers accepted at AAAI 2027</strong>, including <a href="https://arxiv.org/abs/2612.09310">ECOS</a>. <a href="https://github.com/AMAP-ML/.github/blob/03431d24aa46dd12a64c0b7d58d4711408a509a5/profile/README.md#recent-updates">Team announcement</a>.</span>
+  </div>
   <div class="update-item">
     <span class="update-item__date">2026.09.26</span>
     <span class="update-item__text">DreamX had <strong>14 papers accepted to NeurIPS 2026</strong>: 11 in the Main Track and 3 in the Evaluations &amp; Datasets Track, including one Spotlight. <a href="https://github.com/AMAP-ML#recent-updates">Team announcement</a>.</span>
@@ -93,8 +100,8 @@ Featured Projects
   <div class="project-card">
     <span class="project-card__tag project-card__tag--llm">LLM Reasoning</span>
     <div class="project-card__title"><a href="https://arxiv.org/abs/2504.02546">GPG</a></div>
-    <div class="project-card__desc">A simple and strong reinforcement learning baseline for model reasoning — no critic, no reference model, no KL penalty. Adopted by ByteDance's <a href="https://verl.readthedocs.io/en/latest/algo/gpg.html">VERL</a> framework as an official algorithm.</div>
-    <div class="project-card__meta">ICLR 2026 · First Author · 100+ citations · <a href="https://github.com/AMAP-ML/GPG"><img src="https://img.shields.io/github/stars/AMAP-ML/GPG?style=social" alt="GitHub stars"></a></div>
+    <div class="project-card__desc">GPG trains reasoning models directly from answer correctness. On five math benchmarks, it averaged 57.7% versus DAPO’s 56.0% at 45% of the training cost. Available in <a href="https://verl.readthedocs.io/en/latest/algo/gpg.html">verl</a>.</div>
+    <div class="project-card__meta">ICLR 2026 · First Author · {{ site.data.research.gpg_citations }} citations · <a href="https://github.com/AMAP-ML/GPG"><img src="https://img.shields.io/github/stars/AMAP-ML/GPG?style=social" alt="GitHub stars"></a></div>
     <div class="project-card__links"><a href="https://arxiv.org/abs/2504.02546">paper</a><a href="https://github.com/AMAP-ML/GPG">code</a><a href="https://verl.readthedocs.io/en/latest/algo/gpg.html">VERL</a></div>
   </div>
   <div class="project-card">
@@ -126,7 +133,7 @@ Featured Projects
   <div class="project-card">
     <span class="project-card__tag project-card__tag--detection">Detection</span>
     <div class="project-card__title"><a href="https://github.com/meituan/YOLOv6">YOLOv6</a></div>
-    <div class="project-card__desc">Industrial-grade real-time object detection framework with a full training-to-deployment toolchain, broad open-source adoption, and follow-up deployment work on RepVGG-style quantization.</div>
+    <div class="project-card__desc">I led the YOLOv6 project and designed its EfficientRep backbone. Our follow-up work on <a href="https://arxiv.org/abs/2212.01593">QARepVGG</a> reduced the accuracy loss from INT8 quantization on YOLOv6s.</div>
     <div class="project-card__meta"><a href="https://github.com/meituan/YOLOv6"><img src="https://img.shields.io/github/stars/meituan/YOLOv6?style=social" alt="GitHub stars"></a></div>
   </div>
   <div class="project-card">
@@ -163,7 +170,7 @@ Research Journey
   <div class="journey-item">
     <div class="journey-item__period">2020 – 2024 · Meituan</div>
     <div class="journey-item__title">Vision Transformers, Multimodal Models & Industrial AI</div>
-    <div class="journey-item__desc">Built the Visual Intelligence team from scratch. Created Twins (NeurIPS 2021), CPVT (ICLR 2023), VisionLLaMA (ECCV 2024); reproduced LLaMA 7B and built MobileVLM for on-device deployment; open-sourced YOLOv6; shipped autonomous delivery and drone perception systems.</div>
+    <div class="journey-item__desc">Built the Visual Intelligence team from scratch. Created Twins (NeurIPS 2021), CPVT (ICLR 2023), VisionLLaMA (ECCV 2024); reproduced LLaMA 7B and built MobileVLM for on-device deployment; led YOLOv6 and designed its EfficientRep backbone; shipped autonomous delivery and drone perception systems.</div>
   </div>
   <div class="journey-item">
     <div class="journey-item__period">2017 – 2020 · Xiaomi</div>
@@ -188,9 +195,10 @@ Recognition
 ------
 
 <ul class="awards-list">
+  <li><a href="{{ site.data.research.annual_list_url }}"><strong>World’s Top 2% Scientists</strong></a>, Stanford/Elsevier annual citation-impact list, 2024–2026</li>
   <li><strong>Top 100 AI Scholars</strong>, AMiner 2023 — selected from hundreds of thousands of AI researchers worldwide</li>
   <li><strong>3 first-authored papers</strong> on PaperDigest's Most Influential lists: <a href="https://resources.paperdigest.org/2022/02/most-influential-iccv-papers-2022-02/"><em>FairNAS</em></a>, <a href="https://www.paperdigest.org/2025/09/most-influential-nips-papers-2025-09-version/"><em>Twins</em></a>, <a href="https://resources.paperdigest.org/2024/09/most-influential-iclr-papers-2024-09/"><em>CPVT</em></a></li>
-  <li><strong>Area Chair</strong>: ICLR, NeurIPS &nbsp;|&nbsp; <strong>Senior Program Committee</strong>: AAAI, IJCAI</li>
+  <li><strong>Area Chair</strong>: ICLR, ICML, NeurIPS &nbsp;|&nbsp; <strong>Senior Program Committee</strong>: AAAI, IJCAI</li>
   <li><strong>50+ invention patent families with Chinese filings</strong>, including <strong>9 with international filings</strong></li>
 </ul>
 

@@ -3,7 +3,7 @@ layout: archive
 title: "Publications"
 permalink: /publications/
 author_profile: true
-description: "Publication list of Xiangxiang Chu — 120+ research papers and preprints, including 100+ papers published or accepted at leading AI conferences and journals."
+description: "Xiangxiang Chu’s publications in efficient AI, visual architectures, multimodal learning, generative models, reinforcement learning and spatial intelligence."
 ---
 
 {% include base_path %}
@@ -14,20 +14,20 @@ description: "Publication list of Xiangxiang Chu — 120+ research papers and pr
 
 <div class="proof-grid proof-grid--compact">
   <div class="proof-item">
-    <span class="proof-item__number">120+</span>
+    <span class="proof-item__number">{{ site.data.research.papers }}</span>
     <span class="proof-item__label">research papers and preprints</span>
   </div>
   <div class="proof-item">
-    <span class="proof-item__number">16K+</span>
+    <span class="proof-item__number">{{ site.data.research.citations }}</span>
     <span class="proof-item__label">Google Scholar citations</span>
   </div>
   <div class="proof-item">
-    <span class="proof-item__number">6K+</span>
+    <span class="proof-item__number">{{ site.data.research.first_author_citations }}</span>
     <span class="proof-item__label">citations from first-authored works</span>
   </div>
   <div class="proof-item">
-    <span class="proof-item__number">100+</span>
-    <span class="proof-item__label">top-conference &amp; journal papers</span>
+    <span class="proof-item__number">{{ site.data.research.venue_papers }}</span>
+    <span class="proof-item__label">papers at leading AI conferences and journals</span>
   </div>
 </div>
 
@@ -41,9 +41,9 @@ description: "Publication list of Xiangxiang Chu — 120+ research papers and pr
   <a href="#foundation-model-architectures">Architectures</a>
 </div>
 
-You can also find my articles on <u><a href="https://scholar.google.com/citations?user=jn21pUsAAAAJ&hl=zh-CN">my Google Scholar profile</a></u>.
+<p class="profile-proof">As of {{ site.data.research.as_of }}, <a href="{{ site.data.research.scholar_url | escape_once }}">Google Scholar</a> reports an h-index of {{ site.data.research.h_index }} and an i10-index of {{ site.data.research.i10_index }}. For first-author citations, I count only papers from my 100 most-cited works that list me first.</p>
 
-<p class="profile-proof">The publication record includes <strong>100+ papers published or accepted at leading AI conferences and journals</strong>, including Findings tracks. The count combines Google Scholar records with confirmed acceptances as of September 27, 2026; some accepted papers are not yet reflected in Scholar or the selected list below. Each distinct paper is counted once. Workshop papers and technical reports are excluded from this count; individual venues and tracks are identified below where available.</p>
+<p class="profile-proof">The leading-venue count covers my published and accepted papers, excluding workshops, technical reports and preprints without confirmed acceptance. Each paper counts once, even if the final title differs from the preprint.</p>
 
 ---
 
@@ -60,13 +60,13 @@ Representative Works
   <div class="project-card">
     <span class="project-card__tag project-card__tag--llm">Reasoning RL</span>
     <div class="project-card__title"><a href="https://arxiv.org/abs/2504.02546">GPG</a></div>
-    <div class="project-card__desc">A minimal reinforcement-learning baseline for model reasoning: no critic, no reference model, no KL penalty. Adopted by ByteDance's VERL as an official algorithm.</div>
-    <div class="project-card__meta">ICLR 2026 · First Author · 100+ citations · <a href="https://github.com/AMAP-ML/GPG">code</a></div>
+    <div class="project-card__desc">A reinforcement learning algorithm that uses answer correctness without a critic or reference model. In a five-benchmark comparison, GPG averaged 57.7% at 45% of DAPO’s training cost.</div>
+    <div class="project-card__meta">ICLR 2026 · First Author · {{ site.data.research.gpg_citations }} citations · <a href="https://github.com/AMAP-ML/GPG">code</a> · <a href="https://verl.readthedocs.io/en/latest/algo/gpg.html">verl</a></div>
   </div>
   <div class="project-card">
     <span class="project-card__tag project-card__tag--gen">Generation</span>
     <div class="project-card__title"><a href="https://arxiv.org/abs/2503.06132">USP</a></div>
-    <div class="project-card__desc">Unified self-supervised pretraining that bridges image generation and understanding, continuing the first-author line from efficient architectures to foundation models.</div>
+    <div class="project-card__desc">USP uses one set of pretrained weights for image understanding and generation. At similar image quality on DiT-XL/2, training took 98 instead of 622 H20 GPU-days, including pretraining.</div>
     <div class="project-card__meta">ICCV 2025 · First Author · <a href="https://github.com/AMAP-ML/USP">code</a></div>
   </div>
   <div class="project-card">
@@ -105,7 +105,7 @@ Representative Works
   <div class="project-card">
     <span class="project-card__tag project-card__tag--detection">Quantization</span>
     <div class="project-card__title"><a href="https://arxiv.org/abs/2212.01593">QARepVGG</a></div>
-    <div class="project-card__desc">A quantization-aware solution for RepVGG-style re-parameterized networks, addressing the structural quantization challenge behind YOLOv6-like industrial detectors.</div>
+    <div class="project-card__desc">A change to the network branches and training procedure cut the accuracy loss from INT8 quantization on YOLOv6s from 7.4 to 1.3 mAP points on COCO.</div>
     <div class="project-card__meta">AAAI 2024 · First Author · <a href="https://github.com/cxxgtxy/QARepVGG">code</a></div>
   </div>
 </div>
@@ -116,7 +116,7 @@ Representative Works
   <div class="project-card">
     <span class="project-card__tag project-card__tag--detection">Industrial Vision</span>
     <div class="project-card__title"><a href="https://arxiv.org/abs/2209.02976">YOLOv6</a></div>
-    <div class="project-card__desc">An industrial object-detection framework with a full training-to-deployment toolchain and broad open-source adoption.</div>
+    <div class="project-card__desc">I led the development of this real-time object detector at Meituan and designed its EfficientRep backbone for fast inference.</div>
     <div class="project-card__meta">Open Source · <a href="https://github.com/meituan/YOLOv6">code</a></div>
   </div>
   <div class="project-card">
@@ -179,6 +179,10 @@ Collaborative Papers
 ### Image Generation & Editing
 
 <ol>
+  <li><a href="https://neurips.cc/virtual/2026/poster/152353">Breaking the Static: Dynamic Text Conditioning for Diverse Image Generation</a>, <strong>NeurIPS 2026</strong></li>
+  <li><a href="https://arxiv.org/abs/2611.33857">Hybrid Reinforcement Learning for One-step Degraded Infrared and Visible Image Fusion</a>, <strong>NeurIPS 2026</strong></li>
+  <li><a href="https://dblp.org/rec/journals/ijcv/XuJCBMLZGZSC26">SCALAR++: Efficient Controllable Generation via Scale-wise Visual Autoregressive Learning</a>, <strong>IJCV 2026</strong></li>
+  <li><a href="https://arxiv.org/abs/2607.29025">Evaluation-Verification Reward for Consistent Multi-Reference Image Editing</a>, <strong>SIGGRAPH Asia 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2605.15803">E<sup>2</sup>PO: Embedding-perturbed Exploration Preference Optimization for Flow Models</a>, <strong>ICML 2026</strong></li>
   <li>MAR-GRPO: Stabilized GRPO for AR-Diffusion Hybrid Image Generation, <strong>ACM MM 2026</strong></li>
   <li>ConceptWeaver: Weaving Disentangled Concepts with Flow, <strong>ECCV 2026</strong></li>
@@ -201,6 +205,9 @@ Collaborative Papers
 ### Video Generation & Understanding
 
 <ol>
+  <li><a href="https://arxiv.org/abs/2611.40972">DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video</a>, <strong>NeurIPS 2026</strong></li>
+  <li><a href="https://arxiv.org/abs/2611.26516">Plan4D: Generative Plannable 4D Worlds</a>, <strong>NeurIPS 2026</strong></li>
+  <li><a href="https://github.com/AMAP-ML/MACE-Dance">MACE-Dance: Motion-Appearance Cascaded Experts for Music-Driven Dance Video Generation</a>, <strong>SIGGRAPH 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2608.31106">DreamX-Creator: Democratizing Native Audio-Video Generation at 2K Resolution</a>, <strong>2026 Technical Report</strong> <a href="https://github.com/AMAP-ML/DreamX-Creator">[code]</a> <a href="https://huggingface.co/GD-ML/DreamX-Creator">[models]</a></li>
   <li><a href="https://arxiv.org/abs/2608.13489">DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation</a> <a href="https://github.com/AMAP-ML/DreamX-Phi">[project]</a></li>
   <li><a href="https://arxiv.org/abs/2605.18233">MIGA: Enhancing Train-Free Infinite-Frame Generation for Consistent Long Videos</a>, <strong>ICML 2026</strong></li>
@@ -225,13 +232,19 @@ Collaborative Papers
 ### LLM Reasoning & Agents
 
 <ol>
+  <li><a href="https://arxiv.org/abs/2608.28281">LoopArena: Benchmarking Models as Runtime Controllers for Loop Engineering</a>, <strong>ICLR 2027</strong></li>
+  <li><a href="https://arxiv.org/abs/2612.09310">ECOS: Exploration-Calibrated On-Policy Self-Distillation</a>, <strong>AAAI 2027</strong> <a href="https://github.com/AMAP-ML/ECOS">[code]</a></li>
+  <li><a href="https://arxiv.org/abs/2605.17526">SaaSBench: Exploring the Boundaries of Coding Agents in Long-Horizon Enterprise SaaS Engineering</a>, <strong>NeurIPS 2026</strong></li>
+  <li><a href="https://arxiv.org/abs/2610.34768">DynEdit: Dynamic Entropy-Guided Sequential Editing for Large Language Models</a>, <strong>NeurIPS 2026</strong></li>
+  <li><a href="https://arxiv.org/abs/2608.24747">SkillForge: Evolving Verifiable Skills for Reinforcement Learning Agents</a>, <strong>EMNLP 2026 Findings</strong></li>
+  <li><a href="https://arxiv.org/abs/2606.10917">Role-Agent: Bootstrapping LLM Agents via Dual-Role Evolution</a>, <strong>EMNLP 2026</strong> <a href="https://github.com/AMAP-ML/roleagent">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2605.17037">D<sup>2</sup>Evo: Dual Difficulty-Aware Self-Evolution for Data-Efficient Reinforcement Learning</a>, <strong>ICML 2026</strong></li>
   <li>SkillClaw: Let Skills Evolve Collectively with Agentic Evolver <a href="https://github.com/AMAP-ML/SkillClaw">[code]</a></li>
   <li>Ace-Skill: Bootstrapping Multimodal Agents with Prioritized and Clustered Evolution</li>
-  <li>Learning Agentic Policy from Action Guidance</li>
+  <li><a href="https://arxiv.org/abs/2605.12004">Learning Agentic Policy from Action Guidance</a>, <strong>NeurIPS 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2604.15840">CoEvolve: Training LLM Agents via Agent-Data Mutual Evolution</a>, <strong>ACL 2026</strong></li>
-  <li><a href="https://arxiv.org/abs/2602.09856">Code2World: A GUI World Model via Renderable Code Generation</a> <a href="https://github.com/AMAP-ML/Code2World">[code]</a></li>
-  <li><a href="https://arxiv.org/abs/2602.01884">Entropy-Guided Data-Efficient Training for Multimodal Reasoning Reward Models</a></li>
+  <li><a href="https://arxiv.org/abs/2602.09856">Code2World: A GUI World Model via Renderable Code Generation</a>, <strong>NeurIPS 2026</strong> <a href="https://github.com/AMAP-ML/Code2World">[code]</a></li>
+  <li><a href="https://arxiv.org/abs/2602.01884">Entropy-Guided Data-Efficient Training for Multimodal Reasoning Reward Models</a>, <strong>ICASSP 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2601.20614">Harder Is Better: Boosting Mathematical Reasoning via Difficulty-Aware GRPO and Multi-Aspect Question Reformulation</a>, <strong>ICLR 2026</strong> <a href="https://github.com/AMAP-ML/MathForge">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2511.09478">AdaCuRL: Adaptive Curriculum Reinforcement Learning with Invalid Sample Mitigation and Historical Revisiting</a>, <strong>AAAI 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2509.21240">Tree search for LLM agent reinforcement learning</a>, <strong>ICLR 2026</strong> <a href="https://github.com/AMAP-ML/Tree-GRPO">[code]</a></li>
@@ -244,13 +257,15 @@ Collaborative Papers
 ### Multimodal & Vision-Language
 
 <ol>
+  <li><a href="https://neurips.cc/virtual/2026/poster/154350">Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning</a>, <strong>NeurIPS 2026</strong></li>
+  <li><a href="https://arxiv.org/abs/2607.00685">M<sup>2</sup>Note: Continual Evolution of Vision Language Models via Mistake Notebook Learning</a>, <strong>EMNLP 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2601.21406">UniMRG: Generation Enhances Understanding in Unified Multimodal Models via Multi-Representation Generation</a>, <strong>ICML 2026</strong></li>
   <li>Towards High-Resolution Visual Perception via Hierarchical Entity Exploration, <strong>ECCV 2026</strong></li>
-  <li>Visual Enhanced Depth Scaling for Multimodal Latent Reasoning</li>
+  <li><a href="https://arxiv.org/abs/2604.10500">Visual Enhanced Depth Scaling for Multimodal Latent Reasoning</a>, <strong>NeurIPS 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2604.17295">LLaTiSA: Towards Difficulty-Stratified Time Series Reasoning from Visual Perception to Semantics</a>, <strong>ACL 2026</strong></li>
   <li>L2Dir: Integrating L2-Norm and Directional Alignment for Unsupervised Contrastive Representation Learning in Multimodal Retrieval, <strong>ACL 2026</strong></li>
   <li>Beyond Query Bias: Candidate-Aware Iterative Refinement for Zero-Shot Composed Image Retrieval, <strong>ACL 2026 Findings</strong></li>
-  <li><a href="https://arxiv.org/abs/2602.11499">What if Agents Could Imagine? Reinforcing Open-Vocabulary HOI Comprehension through Generation</a></li>
+  <li><a href="https://arxiv.org/abs/2602.11499">What if Agents Could Imagine? Reinforcing Open-Vocabulary HOI Comprehension through Generation</a>, <strong>NeurIPS 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2604.09349">Visually-Guided Policy Optimization for Multimodal Reasoning</a>, <strong>ACL 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2403.04343">Adaptive Task Balancing for Visual Instruction Tuning via Inter-Task Contribution and Intra-Task Difficulty</a>, <strong>WWW 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2601.22920">Q-Hawkeye: Reliable Visual Policy Optimization for Image Quality Assessment</a> <a href="https://github.com/AMAP-ML/Q-Hawkeye">[code]</a></li>
@@ -282,6 +297,7 @@ Collaborative Papers
 ### Foundation Model Architectures
 
 <ol>
+  <li><a href="https://openreview.net/forum?id=popEknHwl3">Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule</a>, <strong>ICLR 2027</strong></li>
   <li><a href="https://arxiv.org/abs/2602.03152">FASA: Frequency-Aware Sparse Attention</a>, <strong>ICLR 2026</strong> <a href="https://github.com/AMAP-ML/FASA-ICLR2026">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2604.08964">Breaking Block Boundaries: Anchor-based History-stable Decoding for Diffusion Large Language Models</a>, <strong>ACL 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2602.02178">AR-MAP: Are Autoregressive Large Language Models Implicit Teachers for Diffusion Large Language Models?</a> <a href="https://github.com/AMAP-ML/AR-MAP">[code]</a></li>
@@ -313,6 +329,8 @@ Collaborative Papers
 ### Maps, Mobility & Recommendation
 
 <ol>
+  <li><a href="https://arxiv.org/abs/2605.22355">TransitLM: A Large-Scale Dataset and Benchmark for Map-Free Transit Route Generation</a>, <strong>NeurIPS 2026</strong></li>
+  <li><a href="https://arxiv.org/abs/2610.18356">Urbex: Agentic Spatial Grounding for City-Scale 3D Scenes</a>, <strong>NeurIPS 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2602.22638">MobilityBench: A Benchmark for Evaluating Route-Planning Agents in Real-World Mobility Scenarios</a>, <strong>KDD 2026 Oral</strong> <a href="https://github.com/AMAP-ML/MobilityBench">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2602.20704">IntRR: A Framework for Integrating SID Redistribution and Length Reduction for Generative Recommendation</a> <a href="https://github.com/AMAP-ML/IntRR">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2602.11664">IntTravel: A Real-World Dataset and Generative Framework for Integrated Multi-Task Travel Recommendation</a> <a href="https://github.com/AMAP-ML/IntTravel">[code]</a></li>
@@ -320,7 +338,7 @@ Collaborative Papers
   <li><a href="https://arxiv.org/abs/2602.03324">SCASRec: A Self-Correcting and Auto-Stopping Model for Generative Route List Recommendation</a></li>
   <li><a href="https://arxiv.org/abs/2601.05432">Thinking with Map: Reinforced Parallel Map-Augmented Agent for Geolocalization</a>, <strong>ACL 2026 Findings</strong></li>
   <li><a href="https://arxiv.org/abs/2509.21179">Intsr: An integrated generative framework for search and recommendation</a>, <strong>CIKM 2026</strong></li>
-  <li><a href="https://arxiv.org/abs/2508.08745">Comprehensive Comparison Network: a framework for locality-aware, routes-comparable and interpretable route recommendation</a></li>
+  <li><a href="https://arxiv.org/abs/2508.08745">Comprehensive Comparison Network: a framework for locality-aware, routes-comparable and interpretable route recommendation</a>, <strong>RecSys 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2505.11306">Effective Probabilistic Time Series Forecasting with Fourier Adaptive Noise-Separated Diffusion</a></li>
   <li>DSFNet: Learning Disentangled Scenario Factorization for Multi-Scenario Route Ranking, <strong>WWW 2025</strong> <a href="https://github.com/AMAP-ML/DSFNet">[code]</a></li>
 </ol>
