@@ -13,26 +13,28 @@ redirect_from:
 
 <p class="profile-subtitle">Senior Director & Head of DreamX, Alibaba</p>
 
-<div class="vision-statement" markdown="1">
-I lead **DreamX** at Alibaba AMAP, where we build **spatial intelligence** systems for mapping, mobility and local services. Our work supports AMAP products used by **300M+ people daily**. My own research asks how to make AI more efficient, from the design of the **YOLOv6** backbone to training image generators with [USP](https://arxiv.org/abs/2503.06132) and reasoning models with [GPG](https://arxiv.org/abs/2504.02546).
+<div class="profile-intro" markdown="1">
+I lead [DreamX](/team/) at Alibaba, where we build foundation models, world models and agents for **spatial intelligence**. For nearly a decade, I’ve worked to **lower training and inference costs without sacrificing model quality**.
+
+**Most of my research has reached production.** Our imaging models ran on over 100 million Xiaomi smartphones. At Meituan, I led [YOLOv6](https://github.com/meituan/YOLOv6) and oversaw its deployment alongside our [Twins](https://arxiv.org/abs/2104.13840) vision transformer. Today, DreamX Agent powers AMAP’s **Navigation Live**, and DreamX Creator enhances images and generates videos for **Saojiebang**, AMAP’s local business rankings.
+
+My **first-author research** spans neural architecture search ([FairNAS](https://arxiv.org/abs/1907.01845)), on-device vision-language models ([MobileVLM](https://arxiv.org/abs/2312.16886)), image generation ([USP](https://arxiv.org/abs/2503.06132)) and reinforcement learning for reasoning ([GPG](https://arxiv.org/abs/2504.02546)).
 </div>
 
 <div class="profile-actions">
-  <a class="profile-action" href="https://scholar.google.com/citations?user=jn21pUsAAAAJ&hl=zh-CN">Google Scholar</a>
-  <a class="profile-action" href="https://github.com/AMAP-ML">DreamX GitHub</a>
-  <a class="profile-action" href="https://x.com/cxx1353574">X / Twitter</a>
-  <a class="profile-action" href="https://xhslink.com/m/3GsP5VoeLzC">Xiaohongshu</a>
+  <a class="profile-action" href="{{ site.data.research.scholar_url | escape_once }}">Google Scholar</a>
   <a class="profile-action" href="/publications/">Publications</a>
-  <a class="profile-action profile-action--primary" href="/team/#join-us">Join DreamX</a>
+  <a class="profile-action profile-action--primary" href="#featured-projects">Featured Projects</a>
 </div>
 
-<div class="stats-grid">
+{% assign citation_floor = site.data.research.citations | remove: ',' | remove: '+' | plus: 0 %}
+<div class="stats-grid profile-stats">
   <div class="stat-item">
-    <span class="stat-number">{{ site.data.research.citations }}</span>
+    <span class="stat-number" title="{{ site.data.research.citations }}">{% if citation_floor >= 18000 %}{{ citation_floor | divided_by: 1000 }}K+{% else %}≈{{ citation_floor | divided_by: 1000.0 | round }}K{% endif %}</span>
     <span class="stat-label">Total Citations</span>
   </div>
   <div class="stat-item">
-    <span class="stat-number">{{ site.data.research.first_author_citations }}</span>
+    <span class="stat-number" title="{{ site.data.research.first_author_citations }}">{{ site.data.research.first_author_citations | remove: ',' | remove: '+' | divided_by: 100 | divided_by: 10.0 }}K+</span>
     <span class="stat-label">First-Author Citations</span>
   </div>
   <div class="stat-item">
@@ -41,120 +43,127 @@ I lead **DreamX** at Alibaba AMAP, where we build **spatial intelligence** syste
   </div>
   <div class="stat-item">
     <span class="stat-number">300M+</span>
-    <span class="stat-label">Daily Users</span>
+    <span class="stat-label">Daily AMAP Users</span>
   </div>
 </div>
 
-<p class="profile-proof"><a href="{{ site.data.research.scholar_url | escape_once }}">Google Scholar</a> · {{ site.data.research.as_of }} · <a href="/publications/">Publications and counting method</a></p>
+<p class="profile-proof">{{ site.data.research.as_of }} · <a href="/publications/">Publication counts</a></p>
 
----
+<h2 id="recognition">Selected Recognition</h2>
 
-Recent Updates
-------
-
-<div class="updates-list">
-  <div class="update-item">
-    <span class="update-item__date">2026.12.18</span>
-    <span class="update-item__text">DreamX had <strong>10 papers accepted at ICLR 2027</strong>, including <a href="https://arxiv.org/abs/2608.28281">LoopArena</a>. <a href="https://github.com/AMAP-ML/.github/blob/703055a0f74fe3f6d6102d33057b88f334774e52/profile/README.md#recent-updates">Team announcement</a>.</span>
-  </div>
-  <div class="update-item">
-    <span class="update-item__date">2026.12.03</span>
-    <span class="update-item__text">DreamX had <strong>3 papers accepted at AAAI 2027</strong>, including <a href="https://arxiv.org/abs/2612.09310">ECOS</a>. <a href="https://github.com/AMAP-ML/.github/blob/03431d24aa46dd12a64c0b7d58d4711408a509a5/profile/README.md#recent-updates">Team announcement</a>.</span>
-  </div>
-  <div class="update-item">
-    <span class="update-item__date">2026.09.26</span>
-    <span class="update-item__text">DreamX had <strong>14 papers accepted to NeurIPS 2026</strong>: 11 in the Main Track and 3 in the Evaluations &amp; Datasets Track, including one Spotlight. <a href="https://github.com/AMAP-ML#recent-updates">Team announcement</a>.</span>
-  </div>
-  <div class="update-item">
-    <span class="update-item__date">2026.09.03</span>
-    <span class="update-item__text"><a href="https://github.com/AMAP-ML/DreamX-Creator">DreamX-Creator 1.0</a> released model weights and inference code for native joint audio-video generation with a 7B model and an autoregressive one-step 2K refiner.</span>
-  </div>
-  <div class="update-item">
-    <span class="update-item__date">2026.08.21</span>
-    <span class="update-item__text">DreamX had three papers accepted to <strong>EMNLP 2026</strong>: <a href="https://arxiv.org/abs/2608.24747">SkillForge</a>, <a href="https://arxiv.org/abs/2606.10917">Role-Agent</a>, and <a href="https://arxiv.org/abs/2607.00685">M<sup>2</sup>Note</a>.</span>
-  </div>
-  <div class="update-item">
-    <span class="update-item__date">2026.08.13</span>
-    <span class="update-item__text"><a href="https://arxiv.org/abs/2608.13489">DreamX-Phi 1.0</a> introduced a geometry-aware, action-conditioned video world model for robotic manipulation and reported leading results on WorldArena 2.0.</span>
-  </div>
-  <div class="update-item">
-    <span class="update-item__date">2026.08.03</span>
-    <span class="update-item__text"><a href="https://github.com/AMAP-ML/LongHorizon-Harness">LongHorizon-Harness</a> introduced a Manage-Execute-Audit loop with durable verified state for reliable long-horizon computer-use agents.</span>
-  </div>
-  <div class="update-item">
-    <span class="update-item__date">2026.07.23</span>
-    <span class="update-item__text"><a href="https://amap-ml.github.io/DreamX_World/">DreamX-World 1.0</a> went live as an interactive world model, following the release of its technical report and open-source 5B model supporting one-minute generation.</span>
-  </div>
-</div>
-
-[View all updates](/news/){: .profile-inline-link}
+<dl class="profile-recognition">
+  <dt><a href="/cv/#professional-service">Area Chair</a></dt>
+  <dd><a href="{{ site.data.research.iclr_ac_url }}">ICLR</a> · ICML&nbsp;2027 · <a href="{{ site.data.research.neurips_top_ac_url }}">NeurIPS (Top AC, 2026)</a></dd>
+  <dt>World’s Top 2% Scientists</dt>
+  <dd><a href="{{ site.data.research.annual_list_url }}">Stanford/Elsevier</a> · 2024–2026</dd>
+  <dt>Paper Digest’s Most Influential Papers</dt>
+  <dd><a href="https://resources.paperdigest.org/2022/02/most-influential-iccv-papers-2022-02/">FairNAS</a> · <a href="https://www.paperdigest.org/2025/09/most-influential-nips-papers-2025-09-version/">Twins</a> · <a href="https://resources.paperdigest.org/2024/09/most-influential-iclr-papers-2024-09/">CPVT</a> (first author)</dd>
+  <dt>Top 100 AI Scholars</dt>
+  <dd>AMiner · 2023 · <a href="{{ site.data.research.aminer_profile_url }}">Scholar profile</a></dd>
+</dl>
 
 ---
 
 Featured Projects
 ------
 
-### Current Focus
+<div class="featured-projects">
+  <section aria-labelledby="original-research">
+    <h3 id="original-research">First-Author Research</h3>
+    <article>
+      <h4><a href="https://arxiv.org/abs/2504.02546">GPG</a></h4>
+      <p>GPG trains reasoning models by rewarding correct answers. It’s supported by <a href="https://verl.readthedocs.io/en/latest/algo/gpg.html">verl</a>, an open-source reinforcement learning framework.</p>
+      <p>Across five math benchmarks, GPG outscored DAPO on average at <strong>45% of the training cost</strong>.</p>
+      <table class="training-comparison" aria-label="GPG paper, Table 9: average score on five math benchmarks and training cost relative to DAPO">
+        <thead><tr><th scope="col">Model</th><th scope="col">Avg. score</th><th scope="col">Training cost</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">GPG-Zero-7B</th><td>57.7%</td><td>0.45×</td></tr>
+          <tr><th scope="row">DAPO-7B</th><td>56.0%</td><td>1.00×</td></tr>
+        </tbody>
+      </table>
+      <footer><a href="https://arxiv.org/pdf/2504.02546#page=9">ICLR 2026, Table 9</a> · <a href="https://github.com/AMAP-ML/GPG">Code</a></footer>
+    </article>
+    <article>
+      <h4><a href="https://arxiv.org/abs/2503.06132">USP</a></h4>
+      <p>USP shares pretrained weights across image understanding and generation. DiT-XL/2 reached comparable image quality in <strong>16% of the GPU time</strong>, including pretraining.</p>
+      <table class="training-comparison" aria-label="USP, Table 4: total training cost for DiT-XL/2 and Fréchet Inception Distance (lower is better)">
+        <thead><tr><th scope="col">Training</th><th scope="col">H20 GPU-days</th><th scope="col">FID ↓</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">With USP</th><td><span class="cost-bar" style="--days: 98">98</span></td><td>9.51</td></tr>
+          <tr><th scope="row">From scratch</th><td><span class="cost-bar" style="--days: 622">622</span></td><td>9.60</td></tr>
+        </tbody>
+      </table>
+      <footer><a href="https://arxiv.org/html/2503.06132v1#S3.T4">ICCV 2025, Table 4</a> · <a href="https://github.com/AMAP-ML/USP">Code</a></footer>
+    </article>
+    <article>
+      <h4><a href="https://arxiv.org/abs/2104.13840">Twins</a> <a href="https://github.com/Meituan-AutoML/Twins"><img loading="lazy" src="https://img.shields.io/github/stars/Meituan-AutoML/Twins?style=social" alt="Twins on GitHub"></a></h4>
+      <p>We deployed Twins at Meituan. It alternates local attention for fine details with global attention over a lower-resolution image.</p>
+      <p>On ImageNet-1K, Twins-SVT-S reached <strong>81.7% top-1 accuracy</strong> versus 81.3% for Swin-T, with <strong>35% fewer FLOPs</strong>.</p>
+      <footer><a href="https://arxiv.org/pdf/2104.13840#page=7">NeurIPS 2021, Table 1</a> · <a href="https://github.com/Meituan-AutoML/Twins">Code</a> · <a href="https://www.paperdigest.org/2025/09/most-influential-nips-papers-2025-09-version/">Paper Digest</a></footer>
+    </article>
+    <article>
+      <h4><a href="https://arxiv.org/abs/2312.16886">MobileVLM</a> <a href="https://github.com/Meituan-AutoML/MobileVLM"><img loading="lazy" src="https://img.shields.io/github/stars/Meituan-AutoML/MobileVLM?style=social" alt="MobileVLM on GitHub"></a></h4>
+      <p>In 2023, we built MobileVLM to answer questions about images directly on a phone. Our projector represents a 336×336 image with <strong>144 visual tokens</strong>, a quarter of the 576 used by LLaVA-1.5.</p>
+      <p>With a 4-bit MobileLLaMA-1.4B language model, MobileVLM generated <strong>21.5&nbsp;tokens/s</strong> on a Snapdragon&nbsp;888 CPU.</p>
+      <footer><a href="https://arxiv.org/html/2312.16886v2#S4.T6">On-device tests</a> · <a href="https://arxiv.org/abs/2402.03766">MobileVLM V2</a> · <a href="https://github.com/Meituan-AutoML/MobileVLM">Code</a></footer>
+    </article>
+  </section>
+  <section aria-labelledby="systems-led">
+    <h3 id="systems-led">Research &amp; Systems Under My Leadership</h3>
+    <article id="longhorizon-harness">
+      <h4><a href="https://arxiv.org/abs/2608.01964">LongHorizon-Harness</a> <a href="https://github.com/AMAP-ML/LongHorizon-Harness"><img loading="lazy" src="https://img.shields.io/github/stars/AMAP-ML/LongHorizon-Harness?style=social" alt="LongHorizon-Harness on GitHub"></a></h4>
+      <p>Agents resume long tasks in a fresh context using only progress verified by an independent auditor.</p>
+      <p>On Terminal-Bench 2.1, adding our harness to Qwen 3.7-Plus and Claude Code raised the success rate from <strong>69.7% to 77.2%</strong> with <strong>24% fewer tokens</strong>.</p>
+      <footer><a href="https://arxiv.org/abs/2608.01964">Paper</a> · <a href="https://arxiv.org/html/2608.01964v2#S3.F5">Token usage</a> · <a href="https://github.com/AMAP-ML/LongHorizon-Harness">Code</a></footer>
+    </article>
+    <article id="dreamx-world">
+      <h4><a href="https://amap-ml.github.io/DreamX_World/">DreamX-World</a></h4>
+      <p>Our open 5B world model lets users steer the camera and trigger events in scenes lasting up to a minute. <a href="https://arxiv.org/html/2604.21686v2#S3.T3">WorldMark</a> evaluated its camera control and visual memory alongside nine other models.</p>
+      <a class="world-preview" href="https://amap-ml.github.io/DreamX_World/" aria-label="Explore scenes from the DreamX-World demo">
+        <img loading="lazy" decoding="async" src="https://amap-ml.github.io/DreamX_World/assets/demo_thumbs/real_video/01.jpg" alt="A realistic scene from DreamX-World">
+        <img loading="lazy" decoding="async" src="https://amap-ml.github.io/DreamX_World/assets/demo_thumbs/dream_video/01.jpg" alt="An imagined scene from DreamX-World">
+      </a>
+      <footer><a href="https://amap-ml.github.io/DreamX_World/">Demo</a> · <a href="https://arxiv.org/abs/2606.16993">Report</a> · <a href="https://github.com/AMAP-ML/DreamX-World">Code</a></footer>
+    </article>
+    <article id="navigation-live">
+      <h4>DreamX Agent · Navigation&nbsp;Live</h4>
+      <p>When positioning is unreliable, Navigation Live uses the phone’s camera to recognize buildings and intersections, helping pedestrians pinpoint their location and see which way to walk.</p>
+      <p>I led the nationwide rollout of AMAP’s multimodal navigation service, powered by DreamX Agent.</p>
+      <footer><a href="https://www.prnewswire.com/news-releases/amap-street-stars-marks-the-first-anniversary-with-spatial-intelligence-upgrade-302874994.html">AMAP release</a> · <a href="https://m.ithome.com/html/1003383.htm" hreflang="zh-CN">IT Home (CN)</a> · <a href="/cv/#professional-experience">My role</a></footer>
+    </article>
+    <article id="yolov6">
+      <h4><span><a href="https://arxiv.org/abs/2209.02976">YOLOv6</a> &amp; <a href="https://arxiv.org/abs/2212.01593">QARepVGG</a></span> <a href="https://github.com/meituan/YOLOv6"><img loading="lazy" src="https://img.shields.io/github/stars/meituan/YOLOv6?style=social" alt="YOLOv6 on GitHub"></a></h4>
+      <p>I led YOLOv6, a real-time detector <a href="https://tech.meituan.com/2022/09/22/YOLOv6-Quantization-in-meituan.html" hreflang="zh-CN">widely deployed at Meituan</a> and supported by <a href="https://github.com/open-mmlab/mmyolo/blob/main/configs/yolov6/README.md">MMYOLO</a>. With quantization-aware training, YOLOv6-S reached <strong>43.3 COCO AP at 869&nbsp;FPS</strong> on an NVIDIA T4 (batch size 32).</p>
+      <p>In my first-author paper on <a href="https://ojs.aaai.org/index.php/AAAI/article/view/29045">QARepVGG (AAAI&nbsp;2024)</a>, we cut the accuracy loss on YOLOv6-S after INT8 post-training quantization from <strong>7.4 to 1.3&nbsp;mAP points</strong>.</p>
+      <footer><a href="https://arxiv.org/pdf/2209.02976#page=12">YOLOv6, Table 17</a> · <a href="https://arxiv.org/pdf/2212.01593#page=7">QARepVGG, Table 8</a></footer>
+    </article>
+  </section>
+</div>
 
-<div class="project-grid project-grid--4col">
-  <div class="project-card">
-    <span class="project-card__tag project-card__tag--llm">LLM Reasoning</span>
-    <div class="project-card__title"><a href="https://arxiv.org/abs/2504.02546">GPG</a></div>
-    <div class="project-card__desc">GPG trains reasoning models directly from answer correctness. On five math benchmarks, it averaged 57.7% versus DAPO’s 56.0% at 45% of the training cost. Available in <a href="https://verl.readthedocs.io/en/latest/algo/gpg.html">verl</a>.</div>
-    <div class="project-card__meta">ICLR 2026 · First Author · {{ site.data.research.gpg_citations }} citations · <a href="https://github.com/AMAP-ML/GPG"><img src="https://img.shields.io/github/stars/AMAP-ML/GPG?style=social" alt="GitHub stars"></a></div>
-    <div class="project-card__links"><a href="https://arxiv.org/abs/2504.02546">paper</a><a href="https://github.com/AMAP-ML/GPG">code</a><a href="https://verl.readthedocs.io/en/latest/algo/gpg.html">VERL</a></div>
+---
+
+<h2 id="recent-updates">Selected Updates</h2>
+
+<div class="updates-list">
+  <div class="update-item">
+    <time class="update-item__date" datetime="2026-12">Dec 2026</time>
+    <span class="update-item__text">ICLR 2027 accepted <a href="https://github.com/AMAP-ML/.github/blob/703055a0f74fe3f6d6102d33057b88f334774e52/profile/README.md#recent-updates">10 papers from DreamX</a>, including <a href="https://arxiv.org/abs/2608.28281">LoopArena</a>, our benchmark for how well models guide coding agents over multiple rounds.</span>
   </div>
-  <div class="project-card">
-    <span class="project-card__tag project-card__tag--gen">World Model</span>
-    <div class="project-card__title"><a href="https://github.com/AMAP-ML/DreamX-World">DreamX-World</a></div>
-    <div class="project-card__desc">A general-purpose interactive world model that creates diverse, high-fidelity virtual environments with camera-controlled navigation and prompt-driven world events.</div>
-    <div class="project-card__meta">DreamX · 2026 · <a href="https://github.com/AMAP-ML/DreamX-World"><img src="https://img.shields.io/github/stars/AMAP-ML/DreamX-World?style=social" alt="GitHub stars"></a></div>
-    <div class="project-card__links"><a href="https://amap-ml.github.io/DreamX_World/">demo</a><a href="https://arxiv.org/abs/2606.16993">tech report</a><a href="https://github.com/AMAP-ML/DreamX-World">code</a><a href="https://github.com/AMAP-ML">DreamX</a></div>
+  <div class="update-item">
+    <time class="update-item__date" datetime="2026-09">Sep 2026</time>
+    <span class="update-item__text">We launched <a href="#navigation-live">Navigation Live</a> across China. Drivers can ask AMAP to add a stop along their route <a href="https://m.ithome.com/html/1003383.htm" hreflang="zh-CN">without leaving navigation</a>.</span>
   </div>
-  <div class="project-card">
-    <span class="project-card__tag project-card__tag--detection">Spatial AI</span>
-    <div class="project-card__title"><a href="https://arxiv.org/abs/2602.22638">MobilityBench</a></div>
-    <div class="project-card__desc">A scalable benchmark for evaluating route-planning agents in real-world mobility scenarios, connecting agent research with AMAP's spatial intelligence anchor.</div>
-    <div class="project-card__meta">KDD 2026 Oral · DreamX · <a href="https://github.com/AMAP-ML/MobilityBench"><img src="https://img.shields.io/github/stars/AMAP-ML/MobilityBench?style=social" alt="GitHub stars"></a></div>
-    <div class="project-card__links"><a href="https://arxiv.org/abs/2602.22638">paper</a><a href="https://github.com/AMAP-ML/MobilityBench">code</a></div>
+  <div class="update-item">
+    <time class="update-item__date" datetime="2026-09">Sep 2026</time>
+    <span class="update-item__text">We released the <a href="https://huggingface.co/GD-ML/DreamX-Creator">model weights</a> and <a href="https://github.com/AMAP-ML/DreamX-Creator">inference code</a> for <strong>DreamX-Creator 1.0</strong>, which generates synchronized audio and video from an image and a prompt.</span>
   </div>
-  <div class="project-card">
-    <span class="project-card__tag project-card__tag--llm">Agent</span>
-    <div class="project-card__title"><a href="https://github.com/AMAP-ML/SkillClaw">SkillClaw</a></div>
-    <div class="project-card__desc">Agentic skill evolution from real interaction traces, turning reusable skills into collective libraries across sessions, devices, and agents.</div>
-    <div class="project-card__meta"><a href="https://github.com/AMAP-ML/SkillClaw"><img src="https://img.shields.io/github/stars/AMAP-ML/SkillClaw?style=social" alt="GitHub stars"></a></div>
-    <div class="project-card__links"><a href="https://github.com/AMAP-ML/SkillClaw">code</a><a href="https://github.com/AMAP-ML">DreamX</a></div>
+  <div class="update-item">
+    <time class="update-item__date" datetime="2026-04">Apr 2026</time>
+    <span class="update-item__text">My first-author paper on <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/61715c5379f9061abc9d8efe3f1723e4-Abstract-Conference.html">GPG</a> appeared at <strong>ICLR 2026</strong>. We showed how to train reasoning models without a critic or a reference model. <a href="https://iclr.cc/media/iclr-2026/Slides/10007935.pdf">Slides (PDF)</a></span>
   </div>
 </div>
 
-### Earlier Impact
-
-<div class="project-grid project-grid--4col">
-  <div class="project-card">
-    <span class="project-card__tag project-card__tag--detection">Detection</span>
-    <div class="project-card__title"><a href="https://github.com/meituan/YOLOv6">YOLOv6</a></div>
-    <div class="project-card__desc">I led the YOLOv6 project and designed its EfficientRep backbone. Our follow-up work on <a href="https://arxiv.org/abs/2212.01593">QARepVGG</a> reduced the accuracy loss from INT8 quantization on YOLOv6s.</div>
-    <div class="project-card__meta"><a href="https://github.com/meituan/YOLOv6"><img src="https://img.shields.io/github/stars/meituan/YOLOv6?style=social" alt="GitHub stars"></a></div>
-  </div>
-  <div class="project-card">
-    <span class="project-card__tag project-card__tag--vlm">Vision-Language</span>
-    <div class="project-card__title"><a href="https://arxiv.org/abs/2312.16886">MobileVLM</a></div>
-    <div class="project-card__desc">A compact vision-language assistant designed for real-time on-device deployment, with 1B/3B models evaluated on mobile hardware such as Snapdragon 888.</div>
-    <div class="project-card__meta">First Author · <a href="https://github.com/Meituan-AutoML/MobileVLM"><img src="https://img.shields.io/github/stars/Meituan-AutoML/MobileVLM?style=social" alt="GitHub stars"></a></div>
-  </div>
-  <div class="project-card">
-    <span class="project-card__tag project-card__tag--arch">Architecture</span>
-    <div class="project-card__title"><a href="https://arxiv.org/abs/2104.13840">Twins</a></div>
-    <div class="project-card__desc">Systematically interleaves local and global attention in a general-purpose vision backbone, outperforming Swin with a simpler, deployment-friendly design. The same compute-context pattern is now common in efficient LLM architectures.</div>
-    <div class="project-card__meta">NeurIPS 2021 · First Author · <a href="https://www.paperdigest.org/2025/09/most-influential-nips-papers-2025-09-version/">PaperDigest Most Influential</a> · <a href="https://github.com/Meituan-AutoML/Twins"><img src="https://img.shields.io/github/stars/Meituan-AutoML/Twins?style=social" alt="GitHub stars"></a></div>
-  </div>
-  <div class="project-card">
-    <span class="project-card__tag project-card__tag--arch">Foundation</span>
-    <div class="project-card__title"><a href="https://arxiv.org/abs/2403.00522">VisionLLaMA</a></div>
-    <div class="project-card__desc">A unified LLaMA-style vision backbone introducing AS2DRoPE, an early resolution-aware extension of 2D rotary position embedding validated across generation and understanding. This multidimensional RoPE design later became mainstream in frontier multimodal and generative Transformers.</div>
-    <div class="project-card__meta">ECCV 2024 · First Author · <a href="https://github.com/Meituan-AutoML/VisionLLaMA"><img src="https://img.shields.io/github/stars/Meituan-AutoML/VisionLLaMA?style=social" alt="GitHub stars"></a></div>
-  </div>
-</div>
+[More news](/news/){: .profile-inline-link}
 
 ---
 
@@ -163,65 +172,30 @@ Research Journey
 
 <div class="journey-timeline">
   <div class="journey-item journey-item--current">
-    <div class="journey-item__period">2024 – Present · Alibaba AMAP</div>
-    <div class="journey-item__title">DreamX: Spatial Intelligence Models & Systems</div>
-    <div class="journey-item__desc">Leading DreamX, a 100+ member product-facing AI team organized around one mission: spatial intelligence. The portfolio connects three core problems — understanding and predicting the world, generating and simulating the world, and planning and acting in the world — with shared foundations in spatial data, multimodal models, reinforcement learning, infrastructure, and evaluation. Representative systems include DreamX-Phi, DreamX-World, MobilityBench, LongHorizon-Harness, SkillClaw, and GPG. DreamX Agent powers Navigation Live, while AIGC and Creator support visual content enhancement for AMAP's Saojiebang and physically grounded video generation. The work contributes to products serving 300M+ users every day. Published 60+ papers at top venues and open-sourced 40+ projects.</div>
+    <div class="journey-item__period">2024 – Present · Alibaba</div>
+    <div class="journey-item__title">Spatial intelligence at DreamX</div>
+    <div class="journey-item__desc">I lead a team that builds world models and agents alongside the algorithms behind AMAP’s route planning, ETA prediction and recommendations.</div>
   </div>
   <div class="journey-item">
     <div class="journey-item__period">2020 – 2024 · Meituan</div>
-    <div class="journey-item__title">Vision Transformers, Multimodal Models & Industrial AI</div>
-    <div class="journey-item__desc">Built the Visual Intelligence team from scratch. Created Twins (NeurIPS 2021), CPVT (ICLR 2023), VisionLLaMA (ECCV 2024); reproduced LLaMA 7B and built MobileVLM for on-device deployment; led YOLOv6 and designed its EfficientRep backbone; shipped autonomous delivery and drone perception systems.</div>
+    <div class="journey-item__title">Vision models for real-world applications</div>
+    <div class="journey-item__desc">I built the foundational vision team. We deployed Twins and YOLOv6 across Meituan and developed 3D perception systems for delivery vehicles and drones.</div>
   </div>
   <div class="journey-item">
     <div class="journey-item__period">2017 – 2020 · Xiaomi</div>
-    <div class="journey-item__title">Neural Architecture Search & AutoML</div>
-    <div class="journey-item__desc">Founded Xiaomi's AutoML team. Produced a series of influential NAS works — FairNAS (ICCV 2021), FairDARTS (ECCV 2020), DARTS- (ICLR 2021), FALSR — establishing new standards for fair and robust architecture search. Featured by Lei Jun.</div>
+    <div class="journey-item__title">AutoML for smartphone cameras</div>
+    <div class="journey-item__desc">I founded Xiaomi’s AutoML team. Our real-time super-resolution and portrait segmentation models ran on more than <strong>100 million smartphones</strong>.</div>
   </div>
   <div class="journey-item">
     <div class="journey-item__period">2013 – 2017 · KingStar</div>
-    <div class="journey-item__title">Power Grid AI & Reinforcement Learning</div>
-    <div class="journey-item__desc">Core contributor to the "Complex Power Grid Autonomous-Collaborative Automatic Voltage Control" project. Contributed 20 invention patents. Awarded the <strong>National Science and Technology Progress First Prize (2018)</strong>.</div>
+    <div class="journey-item__title">Power grid control</div>
+    <div class="journey-item__desc">I studied how reinforcement learning could help control power grids.</div>
   </div>
   <div class="journey-item">
     <div class="journey-item__period">2012 – 2013 · IBM Research China</div>
-    <div class="journey-item__title">Large-Scale Data Analytics</div>
-    <div class="journey-item__desc">Research scientist working on large-scale data analytics and machine learning solutions.</div>
+    <div class="journey-item__title">Large-scale data analytics</div>
+    <div class="journey-item__desc">I developed machine learning methods for analyzing large datasets.</div>
   </div>
-</div>
-
----
-
-Recognition
-------
-
-<ul class="awards-list">
-  <li><a href="{{ site.data.research.annual_list_url }}"><strong>World’s Top 2% Scientists</strong></a>, Stanford/Elsevier annual citation-impact list, 2024–2026</li>
-  <li><strong>Top 100 AI Scholars</strong>, AMiner 2023 — selected from hundreds of thousands of AI researchers worldwide</li>
-  <li><strong>3 first-authored papers</strong> on PaperDigest's Most Influential lists: <a href="https://resources.paperdigest.org/2022/02/most-influential-iccv-papers-2022-02/"><em>FairNAS</em></a>, <a href="https://www.paperdigest.org/2025/09/most-influential-nips-papers-2025-09-version/"><em>Twins</em></a>, <a href="https://resources.paperdigest.org/2024/09/most-influential-iclr-papers-2024-09/"><em>CPVT</em></a></li>
-  <li><strong>Area Chair</strong>: ICLR, ICML, NeurIPS &nbsp;|&nbsp; <strong>Senior Program Committee</strong>: AAAI, IJCAI</li>
-  <li><strong>50+ invention patent families with Chinese filings</strong>, including <strong>9 with international filings</strong></li>
-</ul>
-
----
-
-DreamX Technical System
-------
-
-<div class="two-col">
-<div markdown="1">
-
-**Understand & Predict the World** — Route-planning agents (MobilityBench), map-augmented geolocalization (Thinking-with-Map), urban scene understanding, mobility forecasting, recommendation, and industrial map systems
-
-**Generate & Simulate the World** — Native joint audio-video generation with 2K refinement (DreamX-Creator), interactive world simulation (DreamX-World), GUI world models (Code2World), scene-text editing (FluxText), and 3D editing (RL3DEdit)
-
-**Plan & Act in the World** — Action-conditioned robotic world modeling (DreamX-Phi), verified long-horizon computer use (LongHorizon-Harness), agent skill evolution (SkillClaw), reasoning and self-reflection for physical action (AutoDrive-R2), and LLM reasoning (GPG)
-
-</div>
-<div markdown="1">
-
-**Shared Foundation** — Spatial data and knowledge, multimodal foundation models, reinforcement learning, generative modeling, infrastructure, and evaluation across projects including SpatialGenEval, Omni-WorldBench, FASA, USP, and RealQA
-
-</div>
 </div>
 
 ---
@@ -229,27 +203,7 @@ DreamX Technical System
 Team & Opportunities
 ------
 
-<div class="team-section" markdown="1">
-
-I lead **DreamX** at Alibaba, a 100+ member product-facing AI team building AMAP's spatial intelligence models and systems. DreamX releases are hosted publicly through the [AMAP-ML GitHub organization](https://github.com/AMAP-ML).
-
-**Our philosophy**: We build systems where research quality, engineering discipline, open-source reproducibility, and product deployment reinforce each other. Many core projects ship with reproducible code, and our work contributes to AMAP products serving 300M+ users every day.
-
-<div class="team-section__grid">
-<div class="team-section__item" markdown="1">
-
-#### Open Source
-We maintain [40+ DreamX projects on GitHub](https://github.com/AMAP-ML), organized around understanding and prediction, generation and simulation, planning and action, and a shared technical foundation.
-
-</div>
-<div class="team-section__item" markdown="1">
-
-#### Hiring
-We are always looking for talented **interns, full-time researchers, and AI engineers** in LLM agents, reinforcement learning, world models, multimodal learning, spatial intelligence, and generative AI. Drop me an [email](mailto:cxxgtxy@gmail.com) if interested.
-
-</div>
-</div>
-</div>
+[DreamX](/team/) brings together researchers and engineers working on spatial intelligence, world models and agents at Alibaba. Explore our [open-source projects](https://github.com/AMAP-ML) or [join us](/team/#join-us) as a researcher, engineer or intern.
 
 ---
 

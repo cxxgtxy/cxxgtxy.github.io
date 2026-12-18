@@ -1,97 +1,92 @@
 ---
 layout: archive
-title: "Public Signals & Selected Coverage"
+title: "Research & Industry Impact"
 permalink: /media/
 author_profile: true
-description: "Public research and open-source signals, plus selected media coverage around Xiangxiang Chu's work on DreamX, YOLOv6, MobileVLM, Twins, FairNAS, and product-facing AI systems."
+description: "How Xiangxiang Chu’s work reached AMAP, Meituan and Xiaomi products, open-source frameworks and independent benchmarks."
 ---
 
-{% include base_path %}
+<div class="impact-report">
+  <nav aria-label="Impact sections">
+    <a href="#industry-adoption">Industry</a>
+    <a href="#open-source-ecosystem">Open source</a>
+    <a href="#independent-evaluations">Evaluations</a>
+    <a href="#selected-media-coverage">Coverage</a>
+  </nav>
 
-<div class="news-lead">
-  <p>Selected public research and open-source signals, plus media reports around my work. These items follow the same research trajectory highlighted across this site: efficient AI systems, vision and multimodal foundation models, open-source industrial frameworks, and DreamX's current work on spatial intelligence models and systems.</p>
+  <section id="public-dreamx-signals" aria-labelledby="industry-adoption">
+    <h2 id="industry-adoption">Industry Adoption</h2>
+    <dl>
+      <dt id="navigation-live"><span>Alibaba · AMAP</span>Navigation Live</dt>
+      <dd id="agent-systems">
+        I led the nationwide rollout of <strong>Navigation Live</strong>, powered by DreamX Agent. When positioning is unreliable, pedestrians can point their phone at a street corner to identify nearby buildings and see which way to walk.
+        <small><a href="https://www.prnewswire.com/news-releases/amap-street-stars-marks-the-first-anniversary-with-spatial-intelligence-upgrade-302874994.html">AMAP announcement</a> · <a href="https://m.ithome.com/html/1003383.htm" hreflang="zh-CN">Product coverage (CN)</a></small>
+      </dd>
+      <dt id="saojiebang"><span>Alibaba · AMAP</span>Saojiebang</dt>
+      <dd>
+        My team uses DreamX Creator to enhance photos and generate videos for <strong>Saojiebang</strong>, AMAP’s local business rankings. People can preview a place before deciding where to go.
+        <small><a href="/team/#dreamx-system-map">DreamX systems</a> · <a href="https://github.com/AMAP-ML/DreamX-Creator">Creator research</a></small>
+      </dd>
+      <dt id="object-detection"><span>Meituan</span>YOLOv6 &amp; Twins</dt>
+      <dd>
+        I led YOLOv6 and oversaw the deployment of YOLOv6 and Twins at Meituan. One challenge was preserving accuracy after INT8 quantization. In <a href="https://arxiv.org/pdf/2212.01593#page=7">QARepVGG</a>, we reduced the loss on YOLOv6-S from <strong>7.4 to 1.3 mAP points</strong>.
+        <small><a href="https://tech.meituan.com/2022/09/22/YOLOv6-Quantization-in-meituan.html" hreflang="zh-CN">Quantization at Meituan (CN)</a> · <a href="https://tech.meituan.com/2022/03/24/twins-revisiting-the-design-of-spatial-attention-in-vision-transformers.html" hreflang="zh-CN">Twins architecture (CN)</a></small>
+      </dd>
+      <dt id="automl--neural-architecture-search"><span>Xiaomi</span>Smartphone cameras</dt>
+      <dd>
+        I founded Xiaomi’s AutoML team. Our real-time super-resolution and portrait segmentation models ran on <strong>more than 100 million smartphones</strong>.
+        <small><a href="https://arxiv.org/abs/1901.07261">FALSR paper</a> · <a href="https://github.com/xiaomi-automl/FALSR">Code</a> · <a href="https://arxiv.org/abs/1907.01845">FairNAS</a></small>
+      </dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="open-source-ecosystem">
+    <h2 id="open-source-ecosystem">Open-Source Ecosystem</h2>
+    <dl>
+      <dt>GPG</dt>
+      <dd>The <a href="https://verl.readthedocs.io/en/latest/algo/gpg.html">verl training framework</a> supports Group Policy Gradient for training reasoning models without a critic or a reference model.</dd>
+      <dt>YOLOv6</dt>
+      <dd>OpenMMLab’s <a href="https://github.com/open-mmlab/mmyolo/blob/main/configs/yolov6/README.md">MMYOLO</a> provides training configurations, checkpoints and COCO results for YOLOv6 detectors.</dd>
+      <dt>Twins</dt>
+      <dd>The <a href="https://github.com/huggingface/pytorch-image-models/blob/main/timm/models/twins.py">timm library</a> implements Twins. Developers can load our <a href="https://huggingface.co/timm/twins_svt_small.in1k">ImageNet-pretrained Twins-SVT-S</a> for classification or feature extraction.</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="independent-evaluations">
+    <h2 id="independent-evaluations">Independent Evaluations</h2>
+    <dl>
+      <dt>DreamX-World</dt>
+      <dd>
+        <a href="https://arxiv.org/html/2604.21686v2#S3.T3">WorldMark</a> tested how quickly ten interactive world models responded to camera commands. In first-person scenes from the real world, DreamX-World scored <strong>96.1/100</strong> for translation response and <strong>97.0/100</strong> for rotation response.
+      </dd>
+      <dt>LongHorizon-Harness</dt>
+      <dd>
+        The <a href="https://arxiv.org/html/2610.17616#S4.T1">StateHarness study</a> compared coding agents using the same underlying model. Across five Long-Horizon Terminal-Bench tasks, mean reward was <strong>0.525</strong> for LongHorizon-Harness, 0.427 for Claude Code and 0.576 for StateHarness.
+      </dd>
+    </dl>
+  </section>
+
+  <section id="foundation-models--vision" aria-labelledby="selected-media-coverage">
+    <h2 id="selected-media-coverage">Selected Media Coverage</h2>
+    <dl>
+      <dt>IT Home</dt>
+      <dd><a href="https://m.ithome.com/html/1003383.htm" hreflang="zh-CN">How Navigation Live uses cameras and conversation to guide travelers</a> (CN)</dd>
+      <dt>MarkTechPost</dt>
+      <dd><a href="https://www.marktechpost.com/2024/01/03/meet-mobilevlm-a-competent-multimodal-vision-language-model-mmvlm-targeted-to-run-on-mobile-devices/">Running MobileVLM on mobile devices</a></dd>
+      <dt>Roboflow</dt>
+      <dd><a href="https://roboflow.com/blog/yolov6">A guide to YOLOv6 architecture and performance</a></dd>
+      <dt>Synced</dt>
+      <dd><a href="https://syncedreview.com/2019/02/21/nas-generated-model-achieves-sota-in-super-resolution/">How Xiaomi used neural architecture search for image super-resolution</a></dd>
+    </dl>
+    <details>
+      <summary>More coverage in Chinese</summary>
+      <ul lang="zh-CN">
+        <li><a href="https://mp.weixin.qq.com/s/nMI6nyWWam110EoMGl821A">多模态 Agent</a></li>
+        <li><a href="https://mp.weixin.qq.com/s/grFI_fapRtjVp7CbPkfTNA">VisionLLaMA：面向视觉任务的统一架构</a></li>
+        <li>端侧视觉语言模型：<a href="https://mp.weixin.qq.com/s/-KnewDBeCN7a1XPk22u9Pw">MobileVLM</a> · <a href="https://mp.weixin.qq.com/s/WPLWmxkjlc6_2sn8ToHBqg">MobileVLM V2</a></li>
+        <li><a href="https://www.jiqizhixin.com/articles/2022-06-26-2">美团开源 YOLOv6</a> · <a href="https://www.jiqizhixin.com/articles/2021-02-26">视觉 Transformer 的条件位置编码</a></li>
+        <li><a href="https://mp.weixin.qq.com/s/lMLAd2sTZdRjbMa38HS3vg">专访小米 AutoML 团队</a> · <a href="https://www.jiqizhixin.com/articles/2019-07-05-6">FairNAS</a> · <a href="https://www.jiqizhixin.com/articles/2019-02-20-14">FALSR</a> · <a href="https://weibo.com/1771925961/I3RJIzzj0">小米 AI 实验室成果</a></li>
+      </ul>
+    </details>
+  </section>
 </div>
-
-<div class="research-map">
-  <a href="#public-dreamx-signals">Public DreamX Signals</a>
-  <a href="#agent-systems">Agent Systems</a>
-  <a href="#foundation-models--vision">Foundation Models & Vision</a>
-  <a href="#object-detection">Object Detection</a>
-  <a href="#automl--neural-architecture-search">AutoML & NAS</a>
-</div>
-
----
-
-Public DreamX Signals
-======
-
-1. DreamX ECCV 2026 acceptance wave
-   > Five papers accepted to ECCV 2026, including [OmniDance](https://arxiv.org/abs/2606.30019) as an oral presentation, strengthening the team's recent portfolio across spatial, generative, and multimodal AI
-
-2. [DreamX on the AMAP-ML GitHub Organization](https://github.com/AMAP-ML)
-   > AMAP's unified spatial-intelligence team and portfolio, spanning understanding and prediction, generation and simulation, planning and action, and shared foundations
-
-3. [GPG in ByteDance VERL](https://verl.readthedocs.io/en/latest/algo/gpg.html)
-   > GPG adopted as an official reasoning reinforcement-learning algorithm in the VERL framework
-
-4. [MobilityBench](https://github.com/AMAP-ML/MobilityBench)
-   > Real-world route-planning agent benchmark accepted as an oral paper at KDD 2026
-
-5. [DreamX-World](https://github.com/AMAP-ML/DreamX-World)
-   > DreamX-World 1.0 [live demo](https://amap-ml.github.io/DreamX_World/), technical report, and an open-source 5B model for one-minute interactive world generation
-
-6. [DreamX-Creator 1.0](https://github.com/AMAP-ML/DreamX-Creator)
-   > Open model weights and inference code for native joint audio-video generation with a 7B model and autoregressive one-step 2K refinement
-
----
-
-Agent Systems
-======
-
-1. [多模态Agent](https://mp.weixin.qq.com/s/nMI6nyWWam110EoMGl821A)
-   > Multimodal Agent System
-
----
-
-Foundation Models & Vision
-======
-
-1. [全面超越ViT，美团、浙大等提出视觉任务统一架构VisionLLAMA](https://mp.weixin.qq.com/s/grFI_fapRtjVp7CbPkfTNA)
-   > VisionLLaMA: A unified architecture for vision tasks that surpasses ViT
-
-2. [端侧实时运行、3B媲美7B！美团、浙大等提出MobileVLM V2：更快、更强的端侧视觉语言模型](https://mp.weixin.qq.com/s/WPLWmxkjlc6_2sn8ToHBqg)
-   > MobileVLM V2: Faster and stronger mobile vision language model
-
-3. [骁龙888实时运行，美团、浙大等打造全流程移动端多模态大模型MobileVLM](https://mp.weixin.qq.com/s/-KnewDBeCN7a1XPk22u9Pw)
-   > MobileVLM: Real-time multimodal model running on Snapdragon 888
-
-4. [美团提出基于隐式条件位置编码的Transformer，性能优于 ViT 和 DeiT](https://www.jiqizhixin.com/articles/2021-02-26)
-   > Implicit conditional position encoding Transformer outperforming ViT and DeiT
-
-5. [Twins：重新思考高效的视觉注意力模型设计](https://tech.meituan.com/2022/03/24/twins-revisiting-the-design-of-spatial-attention-in-vision-transformers.html)
-   > Twins: Rethinking efficient visual attention model design
-
----
-
-Object Detection
-======
-
-1. [更准更快的YOLOv6来了，美团出品并开源](https://www.jiqizhixin.com/articles/2022-06-26-2)
-   > YOLOv6: Faster and more accurate, open-sourced by Meituan
-
----
-
-AutoML & Neural Architecture Search
-======
-
-1. [小米AI实验室成果速递](https://weibo.com/1771925961/I3RJIzzj0)
-   > Xiaomi AI Lab research highlights
-
-2. [雷军强推:小米造最强超分辨率算法，现已开源](https://www.jiqizhixin.com/articles/2019-02-20-14)
-   > Lei Jun recommends: Xiaomi's strongest super-resolution algorithm, now open-sourced
-
-3. [超越MnasNet、Proxyless：小米提出全新神经架构搜索算法FairNAS](https://www.jiqizhixin.com/articles/2019-07-05-6)
-   > FairNAS: A new NAS algorithm surpassing MnasNet and Proxyless
-
-4. [两个月三项成果，对标谷歌！独家对话小米AutoML团队，如何让模型搜索更公平](https://mp.weixin.qq.com/s/lMLAd2sTZdRjbMa38HS3vg)
-    > Exclusive interview with Xiaomi AutoML team: Making model search fairer

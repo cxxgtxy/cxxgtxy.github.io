@@ -9,7 +9,7 @@ description: "Recent updates from Xiangxiang Chu and DreamX, including papers, o
 {% include base_path %}
 
 <div class="news-lead">
-  <p>Recent updates from my research, open-source work, and the DreamX team. This activity log connects papers, released code, product-facing AI systems, and hiring signals to DreamX's broader spatial-intelligence mission. Public releases remain available through the <a href="https://github.com/AMAP-ML">AMAP-ML GitHub organization</a>.</p>
+  <p>Research, open-source releases and product launches from my team at Alibaba. Explore <a href="/media/#industry-adoption">where our work is used</a> or browse <a href="https://github.com/AMAP-ML">DreamX on GitHub</a>.</p>
 </div>
 
 <div class="impact-strip">
@@ -23,7 +23,7 @@ description: "Recent updates from Xiangxiang Chu and DreamX, including papers, o
   </div>
   <div>
     <span class="impact-strip__label">Product reach</span>
-    <strong>300M+ daily users</strong>
+    <strong>300M+ daily AMAP users</strong>
   </div>
 </div>
 
@@ -35,6 +35,7 @@ DreamX announcements and selected research releases, in reverse chronological or
 - **2026.12.18** — **ICLR 2027** accepted **10 DreamX papers**. [LoopArena](https://arxiv.org/abs/2608.28281) evaluates how well a model can guide a coding agent across multiple rounds of work. [Team announcement](https://github.com/AMAP-ML/.github/blob/703055a0f74fe3f6d6102d33057b88f334774e52/profile/README.md#recent-updates)
 - **2026.12.03** — **AAAI 2027** accepted **3 DreamX papers**, including [ECOS](https://arxiv.org/abs/2612.09310), a method for calibrating training targets in on-policy self-distillation. [Code](https://github.com/AMAP-ML/ECOS) · [Team announcement](https://github.com/AMAP-ML/.github/blob/03431d24aa46dd12a64c0b7d58d4711408a509a5/profile/README.md#recent-updates)
 - **2026.09.26** — DreamX had **14 papers accepted to NeurIPS 2026**: **11 Main Track** and **3 Evaluations & Datasets (E&D) Track** papers, including **one Spotlight**. [Team announcement](https://github.com/AMAP-ML#recent-updates)
+- **2026.09.16** — AMAP 2026 introduced [**Navigation Live**](/media/#navigation-live), powered by DreamX Agent. Drivers can add a stop by voice, and pedestrians can use their phone’s camera to find their bearings. [AMAP announcement](https://www.prnewswire.com/news-releases/amap-street-stars-marks-the-first-anniversary-with-spatial-intelligence-upgrade-302874994.html) · [Product coverage (CN)](https://m.ithome.com/html/1003383.htm)
 - **2026.09.03** — [DreamX-Creator 1.0](https://github.com/AMAP-ML/DreamX-Creator) released model weights and inference code for native joint audio-video generation with a **7B model** and an **autoregressive one-step 2K refiner**. [Technical report](https://arxiv.org/abs/2608.31106) · [Model weights](https://huggingface.co/GD-ML/DreamX-Creator)
 - **2026.08.21** — DreamX had three papers accepted to **EMNLP 2026**: [SkillForge](https://arxiv.org/abs/2608.24747), [Role-Agent](https://arxiv.org/abs/2606.10917), and [M<sup>2</sup>Note](https://arxiv.org/abs/2607.00685), advancing verifiable skill evolution, dual-role agents, and continual vision-language learning.
 - **2026.08.13** — [DreamX-Phi 1.0](https://arxiv.org/abs/2608.13489) introduced a geometry-aware, action-conditioned video world model for robotic manipulation. At release, it ranked **first on WorldArena 2.0 Track 1** and tied for second on Track 2; model weights and inference code are planned after the challenge concludes. [project](https://github.com/AMAP-ML/DreamX-Phi)

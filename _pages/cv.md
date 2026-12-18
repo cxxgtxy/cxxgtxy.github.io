@@ -91,7 +91,7 @@ Founded and grew Xiaomi's AutoML team from **0 to 10 members**, connecting neura
   <span class="cv-entry__period">Jun 2013 – Mar 2017</span>
 </div>
 
-- Core contributor to the "Complex Power Grid Autonomy — Collaborative Automatic Voltage Control" project, recognized with the **State Scientific and Technological Progress Award, First Prize (2018)**
+- Researched reinforcement learning for power grid control
 
 </div>
 
@@ -149,9 +149,8 @@ Honors &amp; Recognition
 ======
 
 <ul class="awards-list">
-  <li><strong>State Scientific and Technological Progress Award, First Prize</strong>, 2018 — core contributor to the Complex Power Grid Autonomy project</li>
   <li><a href="{{ site.data.research.annual_list_url }}"><strong>World’s Top 2% Scientists</strong></a>, Stanford/Elsevier annual citation-impact list, 2024–2026</li>
-  <li><strong>Top 100 AI Scholars</strong>, AMiner 2023</li>
+  <li><strong>Top 100 AI Scholars</strong>, AMiner 2023 · <a href="{{ site.data.research.aminer_profile_url }}">Scholar profile</a></li>
   <li><strong>3 first-authored papers</strong> on PaperDigest's Most Influential lists: <a href="https://resources.paperdigest.org/2022/02/most-influential-iccv-papers-2022-02/"><em>FairNAS</em></a>, <a href="https://www.paperdigest.org/2025/09/most-influential-nips-papers-2025-09-version/"><em>Twins</em></a>, and <a href="https://resources.paperdigest.org/2024/09/most-influential-iclr-papers-2024-09/"><em>CPVT</em></a></li>
   <li><strong>2nd Place</strong>, Xiaomi "Million Dollar Prize" — Automated Neural Network Design</li>
 </ul>
@@ -162,9 +161,9 @@ Professional Service
 ======
 
 <div class="service-badges">
-  <span class="service-badge">Area Chair · ICLR 2026–2027</span>
-  <span class="service-badge">Area Chair · ICML</span>
-  <span class="service-badge">Area Chair · NeurIPS 2026</span>
+  <span class="service-badge">Area Chair · ICLR <a href="{{ site.data.research.iclr_ac_url }}">2026</a>–2027</span>
+  <span class="service-badge">Area Chair · ICML 2027</span>
+  <a class="service-badge" href="{{ site.data.research.neurips_top_ac_url }}">Top Area Chair · NeurIPS 2026</a>
   <span class="service-badge">SPC · AAAI 2026–2027</span>
   <span class="service-badge">SPC · IJCAI 2026</span>
 </div>

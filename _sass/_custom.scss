@@ -15,7 +15,33 @@
 .profile-subtitle {
   margin: -0.4em 0 1em;
   font-size: 1.08em;
-  color: $gray;
+  color: mix(#000, $gray, 20%);
+}
+
+.profile-intro {
+  border-left: 3px solid $info-color;
+  padding-left: 1em;
+
+  p {
+    margin: 0.65em 0;
+    text-wrap: pretty;
+  }
+}
+
+.profile-intro a,
+.profile-recognition a,
+.vision-statement a,
+.news-lead a,
+.service-badges a,
+.featured-projects a,
+.updates-list a,
+.profile-stats + .profile-proof a {
+  color: mix(#000, $info-color, 38%);
+  text-underline-offset: 0.15em;
+
+  &:hover {
+    color: $dark-gray;
+  }
 }
 
 /* Vision Statement */
@@ -38,7 +64,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.6em;
-  margin: 1.2em 0 1.5em;
+  margin: 1em 0;
 }
 
 .profile-action {
@@ -63,12 +89,12 @@
   }
 
   &--primary {
-    border-color: $info-color;
-    background: $info-color;
+    border-color: mix(#000, $info-color, 38%);
+    background: mix(#000, $info-color, 38%);
     color: #fff !important;
 
     &:hover {
-      background: mix(#000, $info-color, 12%);
+      background: mix(#000, $info-color, 50%);
       color: #fff !important;
     }
   }
@@ -128,6 +154,214 @@
   margin-top: 0.3em;
 }
 
+.profile-stats {
+  margin: 1em 0 0.55em;
+  gap: 0.75em;
+
+  @include breakpoint($large ($x-large - 1px)) {
+    gap: 0.45em;
+
+    .stat-number {
+      font-size: clamp(1.45em, calc(4vw - 0.6em), 2em);
+    }
+  }
+
+  .stat-item {
+    padding: 0.8em 0.4em;
+  }
+
+  .stat-label {
+    color: mix(#000, $gray, 20%);
+    text-wrap: balance;
+  }
+
+  + .profile-proof {
+    margin: 0;
+    color: mix(#000, $gray, 20%);
+    font-size: 0.8em;
+  }
+}
+
+#recognition {
+  margin-top: 1.15em;
+}
+
+.page__content .profile-recognition {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 0.55em 1.4em;
+  margin: 0.8em 0 1.5em;
+  font-size: 0.94em;
+
+  dt {
+    margin: 0;
+    font-weight: 600;
+  }
+
+  dd {
+    margin: 0;
+    font-size: inherit;
+  }
+
+  @include breakpoint(max-width $medium) {
+    grid-template-columns: 1fr;
+    gap: 0.1em;
+
+    dd + dt {
+      margin-top: 0.55em;
+    }
+  }
+}
+
+/* Use more of the space beside the author on narrow laptops. */
+@include breakpoint($large ($x-large - 1px)) {
+  #main:has(.profile-intro) .page {
+    @include suffix(0.5 of 12);
+  }
+}
+
+/* Keep the two sets of work grouped when the columns stack. */
+.featured-projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1.6em;
+
+  section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+  }
+
+  @supports (grid-template-rows: subgrid) {
+    section {
+      grid-row: span 5;
+      grid-template-rows: subgrid;
+    }
+  }
+
+  h3 {
+    margin: 0.8em 0 0;
+    padding-bottom: 0.55em;
+    align-content: center;
+    text-wrap: balance;
+    color: mix(#000, $info-color, 38%);
+    border-bottom: 2px solid $info-color;
+  }
+
+  article {
+    display: flex;
+    flex-direction: column;
+    padding: 0.9em 0;
+    border-bottom: 1px solid $border-color;
+  }
+
+  article:last-child {
+    border-bottom: 0;
+  }
+
+  h4 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.3em;
+    font-size: 1.1em;
+    margin: 0 0 0.35em;
+
+    a {
+      color: $dark-gray;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      height: 18px;
+      font-size: 0.65em;
+    }
+  }
+
+  article p {
+    margin: 0 0 0.65em;
+    font-size: 0.9em;
+    line-height: 1.5;
+    text-wrap: pretty;
+  }
+
+  footer {
+    margin-top: auto;
+    font-size: 0.8em;
+    color: mix(#000, $gray, 25%);
+  }
+
+  @include breakpoint(max-width $small) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.training-comparison,
+.world-preview {
+  margin: auto 0 0.8rem;
+}
+
+.training-comparison {
+  font-size: 0.78em;
+  font-variant-numeric: tabular-nums;
+  border: none;
+
+  th, td {
+    border: none;
+    padding: 0.38em 0.45em;
+    text-align: right;
+  }
+
+  th:first-child {
+    text-align: left;
+    white-space: nowrap;
+  }
+
+  thead {
+    background: #f5f7f8;
+    border: none;
+  }
+
+  tbody tr:first-child {
+    color: mix(#000, $info-color, 45%);
+    background: mix(#fff, $info-color, 87%);
+    font-weight: 600;
+  }
+
+  /* USP: the full bar represents 622 H20 GPU-days from scratch. */
+  .cost-bar {
+    display: grid;
+    grid-template-columns: 1fr 3ch;
+    align-items: center;
+    gap: 0.55em;
+
+    &::before {
+      content: "";
+      width: calc(100% * var(--days) / 622);
+      height: 0.55em;
+      background: mix(#fff, $gray, 45%);
+    }
+  }
+
+  tr:first-child .cost-bar::before {
+    background: mix(#000, $info-color, 28%);
+  }
+}
+
+.world-preview {
+  display: flex;
+  gap: 3px;
+
+  img {
+    flex: 1;
+    width: 0;
+    height: 5.4rem;
+    object-fit: cover;
+  }
+}
+
 /* Updates */
 .updates-list {
   margin: 1.2em 0 0.6em;
@@ -143,13 +377,13 @@
 }
 
 .update-item__date {
-  color: $info-color;
+  color: mix(#000, $info-color, 38%);
   font-size: 0.82em;
   font-weight: 700;
 }
 
 .update-item__text {
-  color: $gray;
+  color: $dark-gray;
   font-size: 0.9em;
   line-height: 1.55;
 }
@@ -316,7 +550,7 @@
 .journey-item__period {
   font-size: 0.8em;
   font-weight: 600;
-  color: $info-color;
+  color: mix(#000, $info-color, 38%);
   text-transform: uppercase;
   letter-spacing: 0.03em;
 }
@@ -330,7 +564,7 @@
 
 .journey-item__desc {
   font-size: 0.9em;
-  color: $gray;
+  color: mix(#000, $gray, 25%);
   line-height: 1.5;
 }
 
@@ -503,6 +737,38 @@
   }
 }
 
+/* On small screens the author profile sits above, not beside, the page title. */
+@include breakpoint(max-width ($large - 1px)) {
+  #main:has(.profile-intro) {
+    margin-top: 1.25em;
+
+    .page__title {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+
+    .author__content {
+      vertical-align: middle;
+      padding: 0 0.5em;
+    }
+
+    .author__name {
+      font-size: clamp(1rem, 5vw, 1.5rem);
+    }
+
+    .author__bio {
+      display: none;
+    }
+
+    .sidebar {
+      margin-bottom: 0.5em;
+    }
+  }
+}
+
 @include breakpoint(max-width $medium) {
   .profile-subtitle {
     margin-top: -0.2em;
@@ -514,8 +780,22 @@
     padding: 0.8em 1em;
   }
 
+  .profile-actions {
+    gap: 0.45em;
+
+    @include breakpoint(max-width 380px) {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+
+      .profile-action--primary {
+        grid-column: 1 / -1;
+      }
+    }
+  }
+
   .profile-action {
-    flex: 1 1 calc(50% - 0.6em);
+    flex: 1 1 auto;
+    padding: 0.55em 0.35em;
     justify-content: center;
     text-align: center;
   }
@@ -523,6 +803,100 @@
   .update-item {
     grid-template-columns: 1fr;
     gap: 0.25em;
+  }
+}
+
+/* On phones the footer links can wrap beyond the theme's fixed 9em space. */
+@media screen and (max-width: $small) {
+  body { padding-bottom: 0; }
+  .page__footer {
+    position: static;
+    float: none;
+    margin-top: 1.5em;
+  }
+}
+
+/* Research and industry impact */
+.impact-report {
+  a, summary {
+    color: mix(#000, $info-color, 38%);
+    text-underline-offset: 0.15em;
+
+    &:hover { color: $dark-gray; }
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4em 1.5em;
+    margin-top: 1em;
+    font-size: 0.84em;
+    font-weight: 600;
+  }
+
+  h2 {
+    margin: 1.65em 0 0;
+    padding-bottom: 0.45em;
+    border-bottom: 2px solid $info-color;
+    font-size: 1.28em;
+  }
+
+  dl {
+    display: grid;
+    grid-template-columns: minmax(10em, 28%) minmax(0, 1fr);
+    margin: 0;
+    line-height: 1.55;
+  }
+
+  dt, dd {
+    margin: 0;
+    padding: 1em 0;
+    font-size: 0.92em;
+  }
+
+  dt {
+    padding-right: 1em;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+
+    span {
+      display: block;
+      margin-bottom: 0.2em;
+      color: mix(#000, $info-color, 38%);
+      font-size: 0.82em;
+      font-weight: 600;
+    }
+  }
+
+  dd + dt, dd + dt + dd {
+    border-top: 1px solid $border-color;
+  }
+
+  small {
+    display: block;
+    margin-top: 0.55em;
+    font-size: 0.88em;
+  }
+
+  details {
+    padding: 1em 0;
+    border-top: 1px solid $border-color;
+    font-size: 0.87em;
+
+    summary { cursor: pointer; }
+    ul { margin: 0.8em 0 0; }
+  }
+
+  @include breakpoint(max-width $small) {
+    nav {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    dl { grid-template-columns: minmax(0, 1fr); }
+    dt { padding-bottom: 0.25em; }
+    dd { padding-top: 0; }
+    dd + dt + dd { border-top: 0; }
   }
 }
 

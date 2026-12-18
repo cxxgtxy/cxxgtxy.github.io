@@ -8,19 +8,18 @@ description: "DreamX at Alibaba AMAP — a 100+ member AI team building spatial 
 
 {% include base_path %}
 
-DreamX: AMAP Spatial Intelligence Models and Systems
-======
+<p id="dreamx-amap-spatial-intelligence-models-and-systems" class="profile-subtitle">Spatial Intelligence at AMAP</p>
 
-I lead **DreamX** at Alibaba, a 100+ member product-facing AI team building spatial intelligence models and systems for AMAP's mapping, mobility, local-service, content, interactive-world, and embodied-AI scenarios.
+I lead **DreamX** at Alibaba. We build world models, generative models and agents. Our team also develops the algorithms behind AMAP’s route planning, arrival time estimates and recommendations.
 
 <div class="vision-statement" markdown="1">
-**One mission: Spatial Intelligence.** We build systems that understand and predict, generate and simulate, plan and act in the real world. DreamX connects academic rigor, open-source reproducibility, engineering discipline, and real-world product deployment.
+**DreamX Agent** powers [Navigation Live](/media/#navigation-live), helping people find their bearings with a phone camera or change a route by voice. **DreamX Creator** enhances images and generates videos for [Saojiebang](/media/#saojiebang), AMAP’s local business rankings.
 </div>
 
 <div class="proof-grid">
   <div class="proof-item">
     <span class="proof-item__number">100+</span>
-    <span class="proof-item__label">product-facing AI team members</span>
+    <span class="proof-item__label">team members, including 30 interns</span>
   </div>
   <div class="proof-item">
     <span class="proof-item__number">40+</span>
@@ -39,27 +38,27 @@ I lead **DreamX** at Alibaba, a 100+ member product-facing AI team building spat
 ---
 
 DreamX System Map
-======
+------
 
-DreamX turns the spatial-intelligence mission into six connected model and system families — **DreamX-Predictor**, **DreamX-World**, **DreamX-Agent**, **DreamX-Phi**, **DreamX-REC**, and **DreamX-Creator** — supported by one shared foundation.
+Six model families share spatial data, training infrastructure and evaluation tools.
 
 <div class="project-grid project-grid--2col">
   <div class="project-card">
     <span class="project-card__tag project-card__tag--detection">Predictor · REC</span>
     <div class="project-card__title">Understand & Predict</div>
-    <div class="project-card__desc">Connect maps, vision, language, mobility, urban scenes, user intent, and product signals to understand spatial context and forecast how the world evolves.</div>
+    <div class="project-card__desc">Predict travel times and recommend places using road conditions, travel patterns and the traveler’s preferences.</div>
     <div class="project-card__meta">MobilityBench · Thinking-with-Map · DSFNet · IntTravel</div>
   </div>
   <div class="project-card">
     <span class="project-card__tag project-card__tag--gen">World · Creator</span>
     <div class="project-card__title">Generate & Simulate</div>
-    <div class="project-card__desc">Create and simulate map-native assets, media, 3D scenes, digital content, and persistent interactive worlds with control and spatial consistency.</div>
+    <div class="project-card__desc">Generate imagery and video for Saojiebang and simulate interactive environments where users control the camera and events.</div>
     <div class="project-card__meta">DreamX-Creator · DreamX-World · Code2World · FluxText · RL3DEdit</div>
   </div>
   <div class="project-card">
     <span class="project-card__tag project-card__tag--llm">Agent · Phi</span>
     <div class="project-card__title">Plan & Act</div>
-    <div class="project-card__desc">Build agents and decision systems that reason, use tools, plan, self-reflect, and turn human goals into digital and physical actions.</div>
+    <div class="project-card__desc">Build agents for multimodal navigation and long-running tasks, and model how a robot’s actions change its surroundings.</div>
     <div class="project-card__meta">DreamX-Phi · LongHorizon-Harness · SkillClaw · AutoDrive-R2 · GPG</div>
   </div>
   <div class="project-card">
@@ -73,7 +72,7 @@ DreamX turns the spatial-intelligence mission into six connected model and syste
 ---
 
 Open Source
-======
+------
 
 DreamX open-source releases are hosted in the [**AMAP-ML GitHub organization**](https://github.com/AMAP-ML). The organization name preserves the established URL, while DreamX is the public team and portfolio brand. Together with earlier releases including YOLOv6 and MobileVLM, the work has accumulated 10,000+ GitHub stars.
 
@@ -95,7 +94,7 @@ DreamX open-source releases are hosted in the [**AMAP-ML GitHub organization**](
 <span id="join-us"></span>
 
 Join DreamX
-======
+------
 
 <div class="team-section" markdown="1">
 
