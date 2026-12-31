@@ -53,7 +53,7 @@ Leads DreamX, an organization with two complementary mandates: building frontier
 - Scaled DreamX from **30 to 100+ members**, including 30 interns; established four technical portfolios from the ground up and built a strong internal leadership bench
 - Led the nationwide delivery of **Navigation Live**, bringing **DreamX Agent** into a large-scale multimodal navigation product and coordinating dozens of researchers and engineers across multiple business teams
 - Led the productization of **AIGC and Creator** through visual content enhancement for AMAP's **Saojiebang** and physically grounded video generation
-- Led a research and open-source program producing **60+ papers at leading conferences and journals** and a portfolio of public releases through the [AMAP-ML GitHub organization](https://github.com/AMAP-ML)
+- Led DreamX’s research and [open-source program](https://github.com/AMAP-ML). In 2026, the team published [**{{ site.data.research.dreamx_2026_papers }} papers at major conferences and journals**]({{ site.data.research.dreamx_2026_url }})
 
 </div>
 

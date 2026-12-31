@@ -26,8 +26,8 @@ I lead **DreamX** at Alibaba. We build world models, generative models and agent
     <span class="proof-item__label">open-source DreamX projects</span>
   </div>
   <div class="proof-item">
-    <span class="proof-item__number">60+</span>
-    <span class="proof-item__label">recent top-venue papers from DreamX</span>
+    <span class="proof-item__number">{{ site.data.research.dreamx_2026_papers }}</span>
+    <span class="proof-item__label">DreamX papers at major venues in 2026</span>
   </div>
   <div class="proof-item">
     <span class="proof-item__number">300M+</span>

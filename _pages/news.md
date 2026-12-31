@@ -14,8 +14,8 @@ description: "Recent updates from Xiangxiang Chu and DreamX, including papers, o
 
 <div class="impact-strip">
   <div>
-    <span class="impact-strip__label">Recent papers</span>
-    <strong>Agents, world models, spatial AI, and generative AI</strong>
+    <span class="impact-strip__label">DreamX research in 2026</span>
+    <strong><a href="{{ site.data.research.dreamx_2026_url }}">{{ site.data.research.dreamx_2026_papers }} papers at major conferences and journals</a></strong>
   </div>
   <div>
     <span class="impact-strip__label">Open releases</span>
@@ -38,7 +38,7 @@ DreamX announcements and selected research releases, in reverse chronological or
 - **2026.09.16** — AMAP 2026 introduced [**Navigation Live**](/media/#navigation-live), powered by DreamX Agent. Drivers can add a stop by voice, and pedestrians can use their phone’s camera to find their bearings. [AMAP announcement](https://www.prnewswire.com/news-releases/amap-street-stars-marks-the-first-anniversary-with-spatial-intelligence-upgrade-302874994.html) · [Product coverage (CN)](https://m.ithome.com/html/1003383.htm)
 - **2026.09.03** — [DreamX-Creator 1.0](https://github.com/AMAP-ML/DreamX-Creator) released model weights and inference code for native joint audio-video generation with a **7B model** and an **autoregressive one-step 2K refiner**. [Technical report](https://arxiv.org/abs/2608.31106) · [Model weights](https://huggingface.co/GD-ML/DreamX-Creator)
 - **2026.08.21** — DreamX had three papers accepted to **EMNLP 2026**: [SkillForge](https://arxiv.org/abs/2608.24747), [Role-Agent](https://arxiv.org/abs/2606.10917), and [M<sup>2</sup>Note](https://arxiv.org/abs/2607.00685), advancing verifiable skill evolution, dual-role agents, and continual vision-language learning.
-- **2026.08.13** — [DreamX-Phi 1.0](https://arxiv.org/abs/2608.13489) introduced a geometry-aware, action-conditioned video world model for robotic manipulation. At release, it ranked **first on WorldArena 2.0 Track 1** and tied for second on Track 2; model weights and inference code are planned after the challenge concludes. [project](https://github.com/AMAP-ML/DreamX-Phi)
+- **2026.08.13** — [DreamX-Phi 1.0](https://arxiv.org/abs/2608.13489) introduced a geometry-aware, action-conditioned video world model for robotic manipulation. At release, it ranked **first on WorldArena 2.0 Track 1** and tied for second on Track 2. The [inference code](https://github.com/AMAP-ML/DreamX-Phi) is now available; model weights are not bundled with the repository. [Inference guide](https://github.com/AMAP-ML/DreamX-Phi/blob/main/INFERENCE.md)
 - **2026.08.03** — [LongHorizon-Harness](https://github.com/AMAP-ML/LongHorizon-Harness) introduced a **Manage-Execute-Audit** loop with durable verified state for reliable long-horizon computer-use agents, improving results across WeaveBench, OSWorld 2.0, and Terminal-Bench 2.1. [paper](https://arxiv.org/abs/2608.01964)
 - **2026.07.23** — [DreamX-World 1.0](https://amap-ml.github.io/DreamX_World/) went live as an interactive world model, following the release of its [technical report](https://arxiv.org/abs/2606.16993) and open-source 5B model supporting **one-minute generation**. [code](https://github.com/AMAP-ML/DreamX-World)
 - **2026.07.20** — [OmniDance](https://arxiv.org/abs/2606.30019) was selected for an **oral presentation at ECCV 2026**, advancing multimodal dance-video generation driven by text, image, and music. [code](https://github.com/AMAP-ML/OmniDance)

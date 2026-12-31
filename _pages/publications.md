@@ -133,7 +133,7 @@ Representative Works
   </div>
   <div class="project-card">
     <span class="project-card__tag project-card__tag--llm">Agents</span>
-    <div class="project-card__title"><a href="https://github.com/AMAP-ML/SkillClaw">SkillClaw</a></div>
+    <div class="project-card__title"><a href="https://arxiv.org/abs/2604.08377">SkillClaw</a></div>
     <div class="project-card__desc">An agentic skill-evolution system that turns real interaction traces into reusable skill libraries across sessions, devices, and agents.</div>
     <div class="project-card__meta">DreamX · <a href="https://github.com/AMAP-ML/SkillClaw">code</a></div>
   </div>
@@ -179,13 +179,16 @@ Collaborative Papers
 ### Image Generation & Editing
 
 <ol>
+  <li><a href="https://arxiv.org/abs/2611.32151">Let The Pixels Through: Rethinking Long Skip Connections for Scalable Pixel Diffusion</a>, <strong>ICLR 2027</strong></li>
+  <li><a href="https://arxiv.org/abs/2612.36664">Masked Generative Pretraining Improves Cross-Dataset Transfer in Pixel-Space Diffusion</a></li>
+  <li><a href="https://arxiv.org/abs/2612.09421">Beyond Encoder Tokens: Learning Query Prefixes for Autoregressive Editing</a></li>
   <li><a href="https://neurips.cc/virtual/2026/poster/152353">Breaking the Static: Dynamic Text Conditioning for Diverse Image Generation</a>, <strong>NeurIPS 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2611.33857">Hybrid Reinforcement Learning for One-step Degraded Infrared and Visible Image Fusion</a>, <strong>NeurIPS 2026</strong></li>
   <li><a href="https://dblp.org/rec/journals/ijcv/XuJCBMLZGZSC26">SCALAR++: Efficient Controllable Generation via Scale-wise Visual Autoregressive Learning</a>, <strong>IJCV 2026</strong></li>
-  <li><a href="https://arxiv.org/abs/2607.29025">Evaluation-Verification Reward for Consistent Multi-Reference Image Editing</a>, <strong>SIGGRAPH Asia 2026</strong></li>
+  <li><a href="https://arxiv.org/abs/2607.29025">Evaluation-Verification Reward for Consistent Multi-Reference Image Editing</a>, <strong>SIGGRAPH Asia 2026</strong> <a href="https://github.com/AMAP-ML/EVR">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2605.15803">E<sup>2</sup>PO: Embedding-perturbed Exploration Preference Optimization for Flow Models</a>, <strong>ICML 2026</strong></li>
-  <li>MAR-GRPO: Stabilized GRPO for AR-Diffusion Hybrid Image Generation, <strong>ACM MM 2026</strong></li>
-  <li>ConceptWeaver: Weaving Disentangled Concepts with Flow, <strong>ECCV 2026</strong></li>
+  <li><a href="https://arxiv.org/abs/2604.06966">MAR-GRPO: Stabilized GRPO for AR-Diffusion Hybrid Image Generation</a>, <strong>ACM MM 2026</strong> <a href="https://github.com/AMAP-ML/mar-grpo">[code]</a></li>
+  <li><a href="https://arxiv.org/abs/2603.28493">ConceptWeaver: Weaving Disentangled Concepts with Flow</a>, <strong>ECCV 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2604.16044">Elucidating the SNR-t Bias of Diffusion Probabilistic Models</a>, <strong>CVPR 2026</strong> <a href="https://github.com/AMAP-ML/DCW">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2603.05769">Layer-wise Instance Binding for Regional and Occlusion Control in Text-to-Image Diffusion Transformers</a>, <strong>CVPR 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2603.03143">Geometry-Guided Reinforcement Learning for Multi-view Consistent 3D Scene Editing</a>, <strong>ECCV 2026</strong> <a href="https://github.com/AMAP-ML/RL3DEdit">[code]</a></li>
@@ -198,23 +201,32 @@ Collaborative Papers
   <li><a href="https://arxiv.org/abs/2505.03329">Flux-text: A simple and advanced diffusion transformer baseline for scene text editing</a>, <strong>IEEE TMM 2026</strong> <a href="https://github.com/AMAP-ML/FluxText">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2411.14871">Preference Alignment for Diffusion Model via Explicit Denoised Distribution Estimation</a></li>
   <li><a href="https://arxiv.org/abs/2408.05008">FlowDreamer: exploring high fidelity text-to-3D generation via rectified flow</a></li>
-  <li>TEXTS-Diff: TEXTS-Aware Diffusion Model for Real-World Text Image Super-Resolution, <strong>ICASSP 2026</strong></li>
+  <li><a href="https://doi.org/10.1109/ICASSP55912.2026.11460382">TEXTS-Diff: TEXTS-Aware Diffusion Model for Real-World Text Image Super-Resolution</a>, <strong>ICASSP 2026</strong></li>
   <li><a href="https://openaccess.thecvf.com/content/ACCV2020/html/Ma_Accurate_and_Efficient_Single_Image_Super-Resolution_with_Matrix_Channel_Attention_ACCV_2020_paper.html">Accurate and efficient single image super-resolution with matrix channel attention network</a>, <strong>ACCV 2020</strong></li>
 </ol>
 
 ### Video Generation & Understanding
 
 <ol>
+  <li><a href="https://arxiv.org/abs/2612.38729">Event-ReHead: Event-Aware Head Retrieval and Memory-Augmented Streaming Video Understanding</a>, <strong>ICLR 2027</strong></li>
   <li><a href="https://arxiv.org/abs/2611.40972">DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video</a>, <strong>NeurIPS 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2611.26516">Plan4D: Generative Plannable 4D Worlds</a>, <strong>NeurIPS 2026</strong></li>
-  <li><a href="https://github.com/AMAP-ML/MACE-Dance">MACE-Dance: Motion-Appearance Cascaded Experts for Music-Driven Dance Video Generation</a>, <strong>SIGGRAPH 2026</strong></li>
+  <li><a href="https://arxiv.org/abs/2611.29618">Mass Forcing: On-Policy Mass-Aware Distillation for Autoregressive Video Generation</a></li>
+  <li><a href="https://arxiv.org/abs/2610.03400">Beyond Entropy: Self-Diagnostic Multi-Role Token Optimization for Video Reasoning</a></li>
+  <li><a href="https://arxiv.org/abs/2609.23369">The Right Future for Action: Learning Action-Relevant Predictive States in World Action Models</a></li>
+  <li><a href="https://arxiv.org/abs/2609.03673">Do Video Generators Track the World Across Segments? A Benchmark and Method for World-State Reasoning in Video Continuation</a></li>
+  <li><a href="https://arxiv.org/abs/2608.27328">R2M-Bench: Evaluating Revisit Memory via Relative Consistency in Interactive Video World Models</a></li>
+  <li><a href="https://arxiv.org/abs/2608.10764">FADE: From Passive Verification to Active Discovery in Counterfactual Video Understanding</a></li>
+  <li><a href="https://arxiv.org/abs/2512.18181">MACE-Dance: Motion-Appearance Cascaded Experts for Music-Driven Dance Video Generation</a>, <strong>SIGGRAPH 2026</strong> <a href="https://github.com/AMAP-ML/MACE-Dance">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2608.31106">DreamX-Creator: Democratizing Native Audio-Video Generation at 2K Resolution</a>, <strong>2026 Technical Report</strong> <a href="https://github.com/AMAP-ML/DreamX-Creator">[code]</a> <a href="https://huggingface.co/GD-ML/DreamX-Creator">[models]</a></li>
-  <li><a href="https://arxiv.org/abs/2608.13489">DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation</a> <a href="https://github.com/AMAP-ML/DreamX-Phi">[project]</a></li>
+  <li><a href="https://arxiv.org/abs/2608.13489">DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation</a> <a href="https://github.com/AMAP-ML/DreamX-Phi">[code]</a></li>
+  <li><a href="https://arxiv.org/abs/2607.18924">Learning Explicit Physical Parameter Control and Benchmarking for Video Generation</a></li>
+  <li><a href="https://arxiv.org/abs/2606.16993">DreamX-World 1.0: A General-Purpose Interactive World Model</a>, <strong>2026 Technical Report</strong> <a href="https://github.com/AMAP-ML/DreamX-World">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2605.18233">MIGA: Enhancing Train-Free Infinite-Frame Generation for Consistent Long Videos</a>, <strong>ICML 2026</strong></li>
-  <li>Towards Memory-Efficient Autoregressive Video Generation via Instance-Specific Parametric Absorption, <strong>ECCV 2026</strong></li>
+  <li><a href="https://arxiv.org/abs/2607.00712">Towards Memory-Efficient Autoregressive Video Generation via Instance-Specific Parametric Absorption</a>, <strong>ECCV 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2606.30019">OmniDance: Multimodal Driven Dance Video Generation with Large-scale Internet Data</a>, <strong>ECCV 2026 Oral</strong> <a href="https://github.com/AMAP-ML/OmniDance">[code]</a></li>
-  <li>Peak-End-Net: A Peak-End Rule Inspired Framework for Generalizable Video Aesthetic Assessment, <strong>ACM MM 2026</strong></li>
-  <li>Omni-WorldBench: Towards a Comprehensive Interaction-Centric Evaluation for World Models</li>
+  <li><a href="https://arxiv.org/abs/2607.13941">Peak-End-Net: A Peak-End Rule Inspired Framework for Generalizable Video Aesthetic Assessment</a>, <strong>ACM MM 2026</strong> <a href="https://github.com/AMAP-ML/Peak-End-Net">[code]</a></li>
+  <li><a href="https://arxiv.org/abs/2603.22212">Omni-WorldBench: Towards a Comprehensive Interaction-Centric Evaluation for World Models</a> <a href="https://github.com/AMAP-ML/Omni-WorldBench">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2603.14935">Video-CoE: Reinforcing Video Event Prediction via Chain of Events</a>, <strong>CVPR 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2512.24271">Taming Hallucinations: Boosting MLLMs' Video Understanding via Counterfactual Video Generation</a>, <strong>CVPR 2026 Findings</strong></li>
   <li><a href="https://arxiv.org/abs/2511.18957">Eevee: Towards Close-up High-resolution Video-based Virtual Try-on</a>, <strong>CVPR 2026 Findings</strong> <a href="https://github.com/AMAP-ML/Eevee">[code]</a></li>
@@ -224,23 +236,28 @@ Collaborative Papers
   <li><a href="https://arxiv.org/abs/2507.11245">Narrlv: Towards a comprehensive narrative-centric evaluation for long video generation models</a>, <strong>ICLR 2026</strong> <a href="https://github.com/AMAP-ML/NarrLV">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2503.10076">VMBench: A Benchmark for Perception-Aligned Video Motion Generation</a>, <strong>ICCV 2025</strong> <a href="https://github.com/AMAP-ML/VMBench">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2504.10358">FingER: Content Aware Fine-grained Evaluation with Reasoning for AI-Generated Videos</a>, <strong>ACM MM 2025</strong> <a href="https://github.com/AMAP-ML/FingER">[code]</a></li>
-  <li>Latent Temporal Discrepancy as Motion Prior: A Loss-Weighting Strategy for Dynamic Fidelity in T2V, <strong>ICASSP 2026</strong></li>
-  <li>Artifact-Aware Evaluation for High-Quality Video Generation, <strong>ICASSP 2026</strong></li>
+  <li><a href="https://arxiv.org/abs/2601.20504">Latent Temporal Discrepancy as Motion Prior: A Loss-Weighting Strategy for Dynamic Fidelity in T2V</a>, <strong>ICASSP 2026</strong></li>
+  <li><a href="https://arxiv.org/abs/2601.20297">Artifact-Aware Evaluation for High-Quality Video Generation</a>, <strong>ICASSP 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2204.02547">Modeling Motion with Multi-Modal Features for Text-Based Video Segmentation</a>, <strong>CVPR 2022</strong></li>
 </ol>
 
 ### LLM Reasoning & Agents
 
 <ol>
-  <li><a href="https://arxiv.org/abs/2608.28281">LoopArena: Benchmarking Models as Runtime Controllers for Loop Engineering</a>, <strong>ICLR 2027</strong></li>
+  <li><a href="https://arxiv.org/abs/2608.28281">LoopArena: Benchmarking Models as Runtime Controllers for Loop Engineering</a>, <strong>ICLR 2027</strong> <a href="https://github.com/AMAP-ML/LoopArena">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2612.09310">ECOS: Exploration-Calibrated On-Policy Self-Distillation</a>, <strong>AAAI 2027</strong> <a href="https://github.com/AMAP-ML/ECOS">[code]</a></li>
+  <li><a href="https://arxiv.org/abs/2611.34440">vSFT: Learning to Verbally Tune Agents at Test Time</a></li>
+  <li><a href="https://arxiv.org/abs/2610.13166">Scaling Agentic Data for Long-Horizon Terminal Intelligence</a></li>
   <li><a href="https://arxiv.org/abs/2605.17526">SaaSBench: Exploring the Boundaries of Coding Agents in Long-Horizon Enterprise SaaS Engineering</a>, <strong>NeurIPS 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2610.34768">DynEdit: Dynamic Entropy-Guided Sequential Editing for Large Language Models</a>, <strong>NeurIPS 2026</strong></li>
+  <li><a href="https://arxiv.org/abs/2608.01964">LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks</a>, <strong>2026 Technical Report</strong> <a href="https://github.com/AMAP-ML/LongHorizon-Harness">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2608.24747">SkillForge: Evolving Verifiable Skills for Reinforcement Learning Agents</a>, <strong>EMNLP 2026 Findings</strong></li>
   <li><a href="https://arxiv.org/abs/2606.10917">Role-Agent: Bootstrapping LLM Agents via Dual-Role Evolution</a>, <strong>EMNLP 2026</strong> <a href="https://github.com/AMAP-ML/roleagent">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2605.17037">D<sup>2</sup>Evo: Dual Difficulty-Aware Self-Evolution for Data-Efficient Reinforcement Learning</a>, <strong>ICML 2026</strong></li>
-  <li>SkillClaw: Let Skills Evolve Collectively with Agentic Evolver <a href="https://github.com/AMAP-ML/SkillClaw">[code]</a></li>
-  <li>Ace-Skill: Bootstrapping Multimodal Agents with Prioritized and Clustered Evolution</li>
+  <li><a href="https://arxiv.org/abs/2606.13316">ReSum: Synergizing LLM Reasoning and Summarization with Reinforcement Learning</a></li>
+  <li><a href="https://arxiv.org/abs/2606.12384">APPO: Agentic Procedural Policy Optimization</a></li>
+  <li><a href="https://arxiv.org/abs/2604.08377">SkillClaw: Let Skills Evolve Collectively with Agentic Evolver</a> <a href="https://github.com/AMAP-ML/SkillClaw">[code]</a></li>
+  <li><a href="https://arxiv.org/abs/2605.08887">Ace-Skill: Bootstrapping Multimodal Agents with Prioritized and Clustered Evolution</a></li>
   <li><a href="https://arxiv.org/abs/2605.12004">Learning Agentic Policy from Action Guidance</a>, <strong>NeurIPS 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2604.15840">CoEvolve: Training LLM Agents via Agent-Data Mutual Evolution</a>, <strong>ACL 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2602.09856">Code2World: A GUI World Model via Renderable Code Generation</a>, <strong>NeurIPS 2026</strong> <a href="https://github.com/AMAP-ML/Code2World">[code]</a></li>
@@ -251,20 +268,22 @@ Collaborative Papers
   <li><a href="https://arxiv.org/abs/2509.01944">AutoDrive-R2: Incentivizing Reasoning and Self-Reflection Capacity for VLA Model in Autonomous Driving</a>, <strong>ICLR 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2508.15709">Position bias mitigates position bias: Mitigate position bias through inter-position knowledge distillation</a>, <strong>EMNLP 2025 oral</strong> <a href="https://github.com/AMAP-ML/Pos2Distill">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2505.19866">HS-STAR: Hierarchical Sampling for Self-Taught Reasoners via Difficulty Estimation and Budget Reallocation</a>, <strong>EMNLP 2025 oral</strong> <a href="https://github.com/AMAP-ML/HS-STaR">[code]</a></li>
-  <li>Ranking-aware Reinforcement Learning for Ordinal Ranking, <strong>ICASSP 2026</strong></li>
+  <li><a href="https://arxiv.org/abs/2601.20585">Ranking-aware Reinforcement Learning for Ordinal Ranking</a>, <strong>ICASSP 2026</strong></li>
 </ol>
 
 ### Multimodal & Vision-Language
 
 <ol>
-  <li><a href="https://neurips.cc/virtual/2026/poster/154350">Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning</a>, <strong>NeurIPS 2026</strong></li>
+  <li><a href="https://arxiv.org/abs/2612.06828">Minding in 360°: Perceiving and Predicting Beyond the 2D Plane for Omni-Scene Understanding</a>, <strong>AAAI 2027</strong></li>
+  <li><a href="https://neurips.cc/virtual/2026/poster/154350">Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning</a>, <strong>NeurIPS 2026</strong> <a href="https://arxiv.org/abs/2612.32044">[arXiv]</a></li>
   <li><a href="https://arxiv.org/abs/2607.00685">M<sup>2</sup>Note: Continual Evolution of Vision Language Models via Mistake Notebook Learning</a>, <strong>EMNLP 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2601.21406">UniMRG: Generation Enhances Understanding in Unified Multimodal Models via Multi-Representation Generation</a>, <strong>ICML 2026</strong></li>
-  <li>Towards High-Resolution Visual Perception via Hierarchical Entity Exploration, <strong>ECCV 2026</strong></li>
+  <li><a href="https://arxiv.org/abs/2605.20914">RISE: Reliable Improvement in Self-Evolving Vision-Language Models</a></li>
+  <li><a href="https://arxiv.org/abs/2607.00816">Towards High-Resolution Visual Perception via Hierarchical Entity Exploration</a>, <strong>ECCV 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2604.10500">Visual Enhanced Depth Scaling for Multimodal Latent Reasoning</a>, <strong>NeurIPS 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2604.17295">LLaTiSA: Towards Difficulty-Stratified Time Series Reasoning from Visual Perception to Semantics</a>, <strong>ACL 2026</strong></li>
-  <li>L2Dir: Integrating L2-Norm and Directional Alignment for Unsupervised Contrastive Representation Learning in Multimodal Retrieval, <strong>ACL 2026</strong></li>
-  <li>Beyond Query Bias: Candidate-Aware Iterative Refinement for Zero-Shot Composed Image Retrieval, <strong>ACL 2026 Findings</strong></li>
+  <li><a href="https://aclanthology.org/2026.acl-long.1604/">L2Dir: Integrating L2-Norm and Directional Alignment for Unsupervised Contrastive Representation Learning in Multimodal Retrieval</a>, <strong>ACL 2026</strong></li>
+  <li><a href="https://aclanthology.org/2026.findings-acl.1120/">Beyond Query Bias: Candidate-Aware Iterative Refinement for Zero-Shot Composed Image Retrieval</a>, <strong>ACL 2026 Findings</strong></li>
   <li><a href="https://arxiv.org/abs/2602.11499">What if Agents Could Imagine? Reinforcing Open-Vocabulary HOI Comprehension through Generation</a>, <strong>NeurIPS 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2604.09349">Visually-Guided Policy Optimization for Multimodal Reasoning</a>, <strong>ACL 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2403.04343">Adaptive Task Balancing for Visual Instruction Tuning via Inter-Task Contribution and Intra-Task Difficulty</a>, <strong>WWW 2026</strong></li>
@@ -282,7 +301,7 @@ Collaborative Papers
 
 <ol>
   <li><a href="https://arxiv.org/abs/2507.00721">UPRE: Zero-Shot Domain Adaptation for Object Detection via Unified Prompt and Representation Enhancement</a>, <strong>ICCV 2025</strong> <a href="https://github.com/AMAP-ML/UPRE">[code]</a></li>
-  <li>PLUG: Revisiting Amodal Segmentation with Foundation Model and Hierarchical Focus, <strong>CVPR 2025</strong></li>
+  <li><a href="https://arxiv.org/abs/2405.16094">PLUG: Revisiting Amodal Segmentation with Foundation Model and Hierarchical Focus</a>, <strong>CVPR 2025</strong></li>
   <li><a href="https://arxiv.org/abs/2312.17071">SCTNet: Single Branch CNN with Transformer Semantic Information for Real-time Segmentation</a>, <strong>AAAI 2024</strong></li>
   <li><a href="https://arxiv.org/abs/2302.02367">FastPillars: A Deployment-friendly Pillar-based 3D Detector</a>, <strong>IEEE TCSVT</strong></li>
   <li><a href="https://arxiv.org/abs/2301.05586">Yolov6 v3.0: A full-scale reloading</a></li>
@@ -297,7 +316,10 @@ Collaborative Papers
 ### Foundation Model Architectures
 
 <ol>
-  <li><a href="https://openreview.net/forum?id=popEknHwl3">Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule</a>, <strong>ICLR 2027</strong></li>
+  <li><a href="https://openreview.net/forum?id=popEknHwl3">Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule</a>, <strong>ICLR 2027</strong> <a href="https://arxiv.org/abs/2612.34357">[arXiv]</a> <a href="https://github.com/AMAP-ML/ASM">[code]</a></li>
+  <li><a href="https://arxiv.org/abs/2610.05373">Towards Unbiased On-Policy Distillation for Block Diffusion Language Models</a></li>
+  <li><a href="https://arxiv.org/abs/2609.21346">IntBMoE: Integrating Block-Level Conditioning into Expert Composition for Full-Participation Mixture-of-Experts</a></li>
+  <li><a href="https://arxiv.org/abs/2606.31315">BlockPilot: Instance-Adaptive Policy Learning for Diffusion-based Speculative Decoding</a></li>
   <li><a href="https://arxiv.org/abs/2602.03152">FASA: Frequency-Aware Sparse Attention</a>, <strong>ICLR 2026</strong> <a href="https://github.com/AMAP-ML/FASA-ICLR2026">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2604.08964">Breaking Block Boundaries: Anchor-based History-stable Decoding for Diffusion Large Language Models</a>, <strong>ACL 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2602.02178">AR-MAP: Are Autoregressive Large Language Models Implicit Teachers for Diffusion Large Language Models?</a> <a href="https://github.com/AMAP-ML/AR-MAP">[code]</a></li>
@@ -314,7 +336,7 @@ Collaborative Papers
 ### Model Compression & AutoML
 
 <ol>
-  <li>Robust MAE-Driven NAS: From Mask Reconstruction to Architecture Innovation, <strong>ICASSP 2026</strong></li>
+  <li><a href="https://doi.org/10.1109/ICASSP55912.2026.11463047">Robust MAE-Driven NAS: From Mask Reconstruction to Architecture Innovation</a>, <strong>ICASSP 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2401.15865">LiDAR-PTQ: Post-Training Quantization for Point Cloud 3D Object Detection</a>, <strong>ICLR 2024</strong></li>
   <li><a href="https://arxiv.org/abs/2311.12086">Masked Autoencoders Are Robust Neural Architecture Search Learners</a></li>
   <li><a href="https://arxiv.org/abs/2311.09550">A Speed Odyssey for Deployable Quantization of LLMs</a></li>
@@ -323,7 +345,7 @@ Collaborative Papers
   <li><a href="https://arxiv.org/abs/2210.00181">EAPruning: Evolutionary Pruning for Vision Transformers and CNNs</a>, <strong>BMVC 2022</strong></li>
   <li><a href="https://arxiv.org/abs/2109.15273">DAAS: Differentiable architecture and augmentation policy search</a></li>
   <li><a href="https://arxiv.org/abs/2009.03658">AutoKWS: Keyword Spotting with Differentiable Architecture Search</a>, <strong>ICASSP 2021</strong></li>
-  <li>Neural Architecture Search on Acoustic Scene Classification, <strong>InterSpeech 2020</strong></li>
+  <li><a href="https://www.isca-archive.org/interspeech_2020/li20n_interspeech.html">Neural Architecture Search on Acoustic Scene Classification</a>, <strong>InterSpeech 2020</strong></li>
 </ol>
 
 ### Maps, Mobility & Recommendation
@@ -332,6 +354,7 @@ Collaborative Papers
   <li><a href="https://arxiv.org/abs/2605.22355">TransitLM: A Large-Scale Dataset and Benchmark for Map-Free Transit Route Generation</a>, <strong>NeurIPS 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2610.18356">Urbex: Agentic Spatial Grounding for City-Scale 3D Scenes</a>, <strong>NeurIPS 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2602.22638">MobilityBench: A Benchmark for Evaluating Route-Planning Agents in Real-World Mobility Scenarios</a>, <strong>KDD 2026 Oral</strong> <a href="https://github.com/AMAP-ML/MobilityBench">[code]</a></li>
+  <li><a href="https://arxiv.org/abs/2608.09634">IntHQ: Task-Interactive Hierarchical Query on Dual-Stream Representations for Generative Recommendation</a></li>
   <li><a href="https://arxiv.org/abs/2602.20704">IntRR: A Framework for Integrating SID Redistribution and Length Reduction for Generative Recommendation</a> <a href="https://github.com/AMAP-ML/IntRR">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2602.11664">IntTravel: A Real-World Dataset and Generative Framework for Integrated Multi-Task Travel Recommendation</a> <a href="https://github.com/AMAP-ML/IntTravel">[code]</a></li>
   <li><a href="https://arxiv.org/abs/2602.04174">GenMRP: A Generative Multi-Route Planning Framework for Efficient and Personalized Real-Time Industrial Navigation</a>, <strong>CIKM 2026</strong></li>
@@ -340,5 +363,5 @@ Collaborative Papers
   <li><a href="https://arxiv.org/abs/2509.21179">Intsr: An integrated generative framework for search and recommendation</a>, <strong>CIKM 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2508.08745">Comprehensive Comparison Network: a framework for locality-aware, routes-comparable and interpretable route recommendation</a>, <strong>RecSys 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2505.11306">Effective Probabilistic Time Series Forecasting with Fourier Adaptive Noise-Separated Diffusion</a></li>
-  <li>DSFNet: Learning Disentangled Scenario Factorization for Multi-Scenario Route Ranking, <strong>WWW 2025</strong> <a href="https://github.com/AMAP-ML/DSFNet">[code]</a></li>
+  <li><a href="https://arxiv.org/abs/2404.00243">DSFNet: Learning Disentangled Scenario Factorization for Multi-Scenario Route Ranking</a>, <strong>WWW 2025</strong> <a href="https://github.com/AMAP-ML/DSFNet">[code]</a></li>
 </ol>
